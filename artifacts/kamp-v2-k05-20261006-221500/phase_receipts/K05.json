@@ -1,0 +1,53 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K05",
+  "status": "PASS",
+  "run_id": "kamp-v2-k05-20261006-221500",
+  "parent_run_id": "kamp-v2-k04-20261006-200000",
+  "rolling_parent_run_id": "kamp-v2-k03r-20261006-220000",
+  "parent_receipt_sha256": "12f26afc4866d22ade60317dbd6e172fa395bd0a6a9a3bcb4be677688077eb42",
+  "created_at": "2026-10-06T11:57:50.161177+00:00",
+  "command": "python scripts/run_kamp_v2_k05.py --k01-run-id kamp-v2-k01-20261006-173900 --k02-run-id kamp-v2-k02-20261006-180000 --k03-run-id kamp-v2-k03-20261006-190000 --k03-rolling-run-id kamp-v2-k03r-20261006-220000 --k04-run-id kamp-v2-k04-20261006-200000 --run-id kamp-v2-k05-20261006-221500 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k04-20261006-200000\\phase_receipts\\K04.json": "12f26afc4866d22ade60317dbd6e172fa395bd0a6a9a3bcb4be677688077eb42",
+    "artifacts\\kamp-v2-k04-20261006-200000\\selection_lock.json": "2482b478b72568d88cd57f7cd2b43627632ebf7717106a085c19793101cf5a34",
+    "artifacts\\kamp-v2-k04-20261006-200000\\thresholds.json": "8940787afd0e648f6727c56e7b8069c9c815e0e73220706372446e3867dea722",
+    "artifacts\\kamp-v2-k03-20261006-190000\\fit_manifest.json": "607e2e6cdf3a6bae676ad1bd40ca73b1c53b6e4c56d420cdd703a88ee9fe2cbd",
+    "artifacts\\kamp-v2-k03r-20261006-220000\\phase_receipts\\K03_ROLLING.json": "876d7aae535052a32d6c346274ade10d8d5f05547904e7f7c276567b7ccb60f6",
+    "artifacts\\kamp-v2-k03r-20261006-220000\\rolling_predictions.csv": "d25ad31c45b548b6e0c7d8d2603591807d63b42b792252ddbe537c4986831acb",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "raw_sources": {
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+  },
+  "code_snapshot_sha256": {
+    "scripts/run_kamp_v2_k05.py": "136381239cb0fbb5e691ef41325b02027d365f9b8529465fedcbb4dc9bab4eb0",
+    "phases/phase_k05.md": "4a6caf61f267c8fd87853cf60a79b5212b094e729804f8f39f7977f7d3b82ae6",
+    "docs/phase_design.md": "887d10d7dcc2685f4b15c44db2f7dcaf5ce2f1208de3d46c0bc0b98004519543"
+  },
+  "outputs_sha256": {
+    "predictions.csv": "42a19cc73c5bdbef30c874f53131bd23e483e3ba3075c5f613c8f647a63a73c9",
+    "confusion_counts.csv": "3c9055c46d92d500ccdec0d5fbf05e634927c0d3d96c36a9e7660faa53da0511",
+    "metrics_by_model.csv": "de2407552036ed2e9c44cd9e211c3570b66f04453ec644a47275cfde4c775a2d",
+    "metrics_by_segment.csv": "9f6c385db8a10f1c505a2405cb3144a1f8baa75e10e59ad9c1e18fd3b1ddec91",
+    "rolling_origin_results.csv": "3e9248f66aa6938699103b4c117294d3f50ff1d504bb286b9c8be8b28e596ee6",
+    "paired_effects.csv": "d9507f0562d1b0f9b99a581d9d48167d1caa90362823848572c5bd8d682672b2",
+    "evaluation_report.md": "bd1555b9e5a7c20caedb4fe8023a8488e13b16f8b7621fd5275685478aed108d"
+  },
+  "checks": {
+    "K04_receipt_PASS": true,
+    "lock_hashes_verified": true,
+    "test_scored_before_label_join": true,
+    "specified_models_reported": true,
+    "point_adjustment": false,
+    "rolling_origin_results": "PASS_R1_R2_R3",
+    "test_based_model_change": false
+  },
+  "model_training_executed": false,
+  "thresholds_computed": false,
+  "test_evaluation_executed": true,
+  "failures": [],
+  "hold_reasons": [],
+  "next": "K06 eligible; run registered error, robustness, and stress analyses"
+}

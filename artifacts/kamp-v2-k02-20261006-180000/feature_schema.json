@@ -1,0 +1,25 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K02",
+  "rounding": "six decimal places",
+  "models": {
+    "B0": "upper/lower uncentered RMS",
+    "B1_B2": "M0 per-channel mean and AC RMS (6)",
+    "A1": "M0 plus first-difference mean and AC RMS, t=3..19",
+    "A2": "M0 plus VAR(3) residual mean and AC RMS, t=3..19"
+  },
+  "allowed_sensors": [
+    "AI0_Vibration",
+    "AI1_Vibration",
+    "AI2_Current"
+  ],
+  "forbidden_inputs": [
+    "Equipment_state",
+    "label",
+    "file",
+    "source_row",
+    "segment_id",
+    "time_position"
+  ],
+  "production_var_note": "K02 toy coefficients only; K03 fits ridge VAR(3) on normal train."
+}

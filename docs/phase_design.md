@@ -2,7 +2,7 @@
 
 작성일: 2026-10-06 KST  
 설계 ID: `kamp-residual-v2`  
-상태: **K00·K01 PASS (Paderborn 하위 트랙 HOLD) / K02~K07 실행 전**  
+상태: **K00·K01·K02·K03·K04·K05·K06·K07 PASS (Paderborn 하위 트랙 HOLD)**  
 목적: KAMP 정상·이상 자료에서 기본 특징, 다른 탐지 원리, 차분, 예측 잔차의 오경보·미탐 차이를 재현 가능하게 검증한다.
 
 ## 1. 이 문서의 역할과 적용 범위
@@ -149,12 +149,12 @@ point adjustment는 금지한다. 일부 창 경보를 전체 구간 정탐으�
 |---|---|---|---|---|
 | K00 | v2 계약·변경 이력 고정 | 본 문서·RULE·기존 결과 | protocol_v2, registry, reuse plan | PASS; Paderborn HOLD |
 | K01 | KAMP 감사·split 재사용 검증 | EX01 KAMP 산출물·원본 | v2 입력/구간/split manifest | PASS (KAMP 전용) |
-| K02 | E00·특징·인과성 검증 | K01 manifest | 창/특징 계약·구현 검사 | NOT_STARTED |
-| K03 | 정상 train 학습 | K02 검증·train | 5후보 모델·OOF·fit manifest | NOT_STARTED |
-| K04 | 정상 검증·잠금 | K03 모델·validation | threshold·research reference·lock | NOT_STARTED |
-| K05 | 고정 KAMP 평가 | lock·test | F1/FPR/coverage·rolling 표 | NOT_STARTED |
-| K06 | 오류·강건성·선택 외부 | K05·등록 목록 | 조건별 오류·스트레스·외부 표 | NOT_STARTED |
-| K07 | 보고·재현·활용 | 모든 receipt·결과 | 최종 보고·평가항목 증거표 | NOT_STARTED |
+| K02 | E00·특징·인과성 검증 | K01 manifest | 창/특징 계약·구현 검사 | PASS (`kamp-v2-k02-20261006-180000`) |
+| K03 | 정상 train 학습 | K02 검증·train | 5후보 모델·OOF·fit manifest | PASS (`kamp-v2-k03-20261006-190000`) |
+| K04 | 정상 검증·잠금 | K03 모델·validation | threshold·research reference·lock | PASS (`kamp-v2-k04-20261006-200000`) |
+| K05 | 고정 KAMP 평가 | lock·test | F1/FPR/coverage·rolling 표 | PASS (`kamp-v2-k05-20261006-221500`) |
+| K06 | 오류·강건성·선택 외부 | K05·등록 목록·보완 K03/K04 lock | 조건별 오류·스트레스·ablation·precision·외부 표 | PASS (`kamp-v2-k06-20261006-234500`; Paderborn HOLD) |
+| K07 | 보고·재현·활용 | 모든 receipt·결과 | 최종 보고·평가항목 증거표 | PASS (`kamp-v2-k07-20261007-000000`; Paderborn HOLD) |
 
 K00→K01→K02→K03→K04→K05→K06→K07 순이다. 단계별 PASS는 계약·재현·산출물의 완결성을 뜻한다. 잔차 성능이 나쁘다는 이유로 기술적 Phase를 FAIL 처리하지 않는다. 상태는 NOT_STARTED/RUNNING/PASS/HOLD/FAIL/SKIP로 기록하고 필수 KAMP와 선택 외부를 구분한다.
 
@@ -307,4 +307,4 @@ S0는 일정 이득에서 EWMA와 대응하지만 혁신은 일반적으로 단�
 
 문헌은 분할·평가·해석·구현의 근거이며 잔차 개선을 보증하지 않는다. 기존 [문헌 검토](../reports/external_residual_model_validation_literature_review.md), [물리 통합 검토](../reports/external_residual_physics_integration_review.md), [전체 재검토](../reports/experiment_design_reassessment_20261006.md)의 원문 연결을 따른다. 개체 분할과 다양성은 [Vieira et al.](https://arxiv.org/abs/2509.22267), 정상 학습 AE의 예는 [Ahmad et al.](https://arxiv.org/abs/2101.11539), 보정 조건은 [공식 calibration 문서](https://scikit-learn.org/stable/modules/calibration.html)를 참고한다. 다른 연구의 AUROC/F1을 본 실험의 예상 성능으로 가져오지 않는다.
 
-**다음 실행은 K02이다.** K01에서 원본 hash·행 lineage·KAMP split을 재검증하고 rolling/OOF block manifest를 생성했다. Paderborn 하위 트랙은 사용 목적과 파싱 실패 처리를 확인할 때까지 HOLD다. K02를 통과하기 전 K03 학습은 시작하지 않는다. K00/K01 PASS는 모델 구현 완료 또는 새 성능 측정을 뜻하지 않는다.
+**K06과 K07은 PASS다.** 보완 K03/K04에서 8개 sensor-ablation 및 B1/A2 original-precision의 fit/validation threshold를 고정한 뒤, 기존 K04/K05 test lock으로 모두 평가했다. K07은 receipt chain, 최종 보고서, rubric evidence, 재현성 보고서, field-use proposal과 37개 artifact hash index를 생성했다. Paderborn은 사용 목적/parser gate 미해결로 명시적 HOLD이며 KAMP PASS를 차단하지 않는다.

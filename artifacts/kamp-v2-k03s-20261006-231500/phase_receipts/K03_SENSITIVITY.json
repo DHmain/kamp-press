@@ -1,0 +1,58 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K03_SENSITIVITY",
+  "status": "PASS",
+  "run_id": "kamp-v2-k03s-20261006-231500",
+  "parent_run_id": "kamp-v2-k02-20261006-180000",
+  "created_at": "2026-10-06T12:17:28.932100+00:00",
+  "command": "python scripts/run_kamp_v2_k03_sensitivity.py --k01-run-id kamp-v2-k01-20261006-173900 --k02-run-id kamp-v2-k02-20261006-180000 --run-id kamp-v2-k03s-20261006-231500 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k02-20261006-180000\\phase_receipts\\K02.json": "5d055bbb7ee42ea01158e88a0576cb0684b212b01c69426028748f0a5f189879",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77",
+    "artifacts\\kamp-v2-k01-20261006-173900\\oof_block_manifest.csv": "df4a25097651b3fc1f3c84f71311068e94e12f8bf1451fedfc711e266ecc02ec"
+  },
+  "raw_sources": {
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e"
+  },
+  "outputs_sha256": {
+    "fit_manifest.json": "faaf41141aa26ff6224877c41fcc94c5dca915bf033470f45fad75c22d593dd5",
+    "fit_manifest.csv": "4638ab2c408d19b8c5a0f4a1f9c5434d87ddbca11f16c4832b8f5dc4a5aa3e34",
+    "validation_predictions.csv": "6d6bd9d826fb53597bd37f6510b1d2b31ee0d00e13656bc8a4181d6cdebc3164",
+    "oof_predictions.csv": "c37bafa16ef6c831e353c2c54363922bcced9eac4fa5b8945f26bd0b9500e7e8",
+    "model_failures.csv": "6828a493a750bd6fa84850df8b571a4411695cc51b99f7def1bf3332d6675bdc",
+    "models/B1_upper_only.joblib": "44b62cf1b31c10df45e6338dd2fa2a6be138ccd8df096270de1e1d68161900e8",
+    "models/B1_lower_only.joblib": "52989b9e5bd4c908470aaf458a7032a6dae8236d951dac9579b4aa38a3899ea0",
+    "models/B1_current_only.joblib": "b47b799a73f290340795cb8a21ad0b89b2c268bbdb0bc49015102abac1ae8ad9",
+    "models/B1_all.joblib": "3c84b6b5ab59f312663ecdc7ba302553794d07c9f29ee606781cdb596b9eb851",
+    "models/A2_upper_only.joblib": "c708a715bbbded470bc1f4a3c6e1e8b37f5ec99a0d1c17dfbdf63223f4021b83",
+    "models/A2_lower_only.joblib": "4708a360f13aef5e2ff8669c36f8403c60d06d3618b55c76dba342fcfe3963af",
+    "models/A2_current_only.joblib": "3114bf16ed15fca06c10c766486f919176ca7ee6f3357ec3d553c1b3d8060b6e",
+    "models/A2_all.joblib": "d100886f1e9cd34ace23611f1db487772cd4a0187c2a070a461d03295a240a77",
+    "models/B1_original_precision.joblib": "26e1339083f9f47a7a48e3ca1f4cd7c0f4de0abcf3a8e1591c16f7c93edcd7f7",
+    "models/A2_original_precision.joblib": "d104579c5539c459842e70d0e81fc732a78dd09b331372f82fd8bf9a1cc56b2f"
+  },
+  "checks": {
+    "variants": [
+      "B1_upper_only",
+      "B1_lower_only",
+      "B1_current_only",
+      "B1_all",
+      "A2_upper_only",
+      "A2_lower_only",
+      "A2_current_only",
+      "A2_all",
+      "B1_original_precision",
+      "A2_original_precision"
+    ],
+    "normal_train_only": true,
+    "common_oof": true,
+    "test_used_for_fit": false,
+    "all_finite": true
+  },
+  "model_training_executed": true,
+  "thresholds_computed": false,
+  "test_evaluation_executed": false,
+  "failures": [],
+  "next": "K04 sensitivity threshold lock eligible"
+}

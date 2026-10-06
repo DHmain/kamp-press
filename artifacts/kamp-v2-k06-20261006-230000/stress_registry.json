@@ -1,0 +1,15 @@
+{
+  "eligible_normal_test_segments": 57,
+  "conditions_per_segment": 12,
+  "models": [
+    "B1",
+    "A1",
+    "A2"
+  ],
+  "sigma_source": "normal train raw ddof=0",
+  "labels_used": false,
+  "limitations": [
+    "synthetic diagnostic only",
+    "not fault F1 or lead-time evidence"
+  ]
+}

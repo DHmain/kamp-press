@@ -1,0 +1,46 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K04_SENSITIVITY",
+  "status": "PASS",
+  "run_id": "kamp-v2-k04s-20261006-233000",
+  "parent_run_id": "kamp-v2-k03s-20261006-231500",
+  "created_at": "2026-10-06T12:18:15.227845+00:00",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k03s-20261006-231500\\phase_receipts\\K03_SENSITIVITY.json": "48b062cbb4876730c53041d80b77170f052bc62e0f67906706eee8c80269da43",
+    "artifacts\\kamp-v2-k03s-20261006-231500\\fit_manifest.json": "faaf41141aa26ff6224877c41fcc94c5dca915bf033470f45fad75c22d593dd5",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "outputs_sha256": {
+    "validation_predictions.csv": "8aa2af73c4da49cac74ce9b76c134fea60aa692b26dbe6cf64e0f3ec16a7305a",
+    "thresholds.json": "db3d052fcc7e3e8fceb0578cc2f4b796b9706ebb9a98efbba8c595c349969aa0",
+    "selection_lock.json": "4f40e1c5262416a0c569c75678cec944d1ac5711c92fa9e31d13bbffacbf3ae7",
+    "rationale.md": "f727dd135ac2ba071f9839b93790e23cc61b609a28ac38c5ae635a84ab74eddb"
+  },
+  "checks": {
+    "variants": [
+      "A2_all",
+      "A2_current_only",
+      "A2_lower_only",
+      "A2_original_precision",
+      "A2_upper_only",
+      "B1_all",
+      "B1_current_only",
+      "B1_lower_only",
+      "B1_original_precision",
+      "B1_upper_only"
+    ],
+    "validation_only": true,
+    "test_used": false,
+    "winner_selection_by_validation_FPR": false,
+    "all_finite": true,
+    "primary_q": 0.99,
+    "sensitivity_q": [
+      0.95,
+      0.975
+    ]
+  },
+  "model_training_executed": false,
+  "thresholds_computed": true,
+  "test_evaluation_executed": false,
+  "next": "K06 eligible with fixed supplemental K04 lock"
+}

@@ -1,0 +1,17 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K02",
+  "status": "REGISTERED_NOT_EXECUTED",
+  "interventions": [
+    "step \u00b10.5 sigma at index20, each sensor",
+    "ramp +0.5 sigma over indices20..29, each sensor",
+    "gain 1.05 after index20, each sensor"
+  ],
+  "minimum_segment_length": 40,
+  "sigma_source": "normal raw train ddof=0",
+  "limitations": [
+    "synthetic diagnostics only",
+    "no short-segment concatenation",
+    "not fault performance or lead-time evidence"
+  ]
+}

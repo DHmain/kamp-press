@@ -1,0 +1,2 @@
+status,scope,reason
+HOLD,original_precision_vs_6dp,No pre-locked original-precision K03 fit/K04 threshold artifact; full-pipeline refit not substituted after test

@@ -1,0 +1,45 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K04",
+  "primary_q": 0.99,
+  "sensitivity_q": [
+    0.95,
+    0.975
+  ],
+  "quantile_rule": "ceil(q*n) order statistic, zero-based index ceil(q*n)-1",
+  "exceedance": "score > threshold",
+  "policies": {
+    "P0": "single-window exceedance",
+    "P1": "two consecutive exceedances within segment"
+  },
+  "thresholds": {
+    "B0": {
+      "0.99": 4.440554193182642,
+      "0.95": 2.8329740709829707,
+      "0.975": 3.4885071319347754
+    },
+    "B1": {
+      "0.99": 23.77639311508372,
+      "0.95": 13.027129791824485,
+      "0.975": 17.082869828336815
+    },
+    "B2": {
+      "0.99": 0.6150541460644173,
+      "0.95": 0.5676629866273055,
+      "0.975": 0.5895338036363574
+    },
+    "A1": {
+      "0.99": 30.798940070650126,
+      "0.95": 20.4921722867849,
+      "0.975": 25.538657103520563
+    },
+    "A2": {
+      "0.99": 33.495186924347244,
+      "0.95": 24.801272994405288,
+      "0.975": 28.19713516069979
+    }
+  },
+  "validation_windows": 248,
+  "selection_rule": "fixed B1 research reference; no validation-FPR winner selection",
+  "probability_claim": false
+}

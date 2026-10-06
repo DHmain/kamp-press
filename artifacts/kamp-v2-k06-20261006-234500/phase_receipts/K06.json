@@ -1,0 +1,55 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K06",
+  "status": "PASS",
+  "run_id": "kamp-v2-k06-20261006-234500",
+  "parent_run_id": "kamp-v2-k05-20261006-221500",
+  "created_at": "2026-10-06T12:20:12.071984+00:00",
+  "command": "python scripts/run_kamp_v2_k06.py --k01-run-id kamp-v2-k01-20261006-173900 --k02-run-id kamp-v2-k02-20261006-180000 --k03-run-id kamp-v2-k03-20261006-190000 --k04-run-id kamp-v2-k04-20261006-200000 --k05-run-id kamp-v2-k05-20261006-221500 --k03-sensitivity-run-id kamp-v2-k03s-20261006-231500 --k04-sensitivity-run-id kamp-v2-k04s-20261006-233000 --run-id kamp-v2-k06-20261006-234500 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k05-20261006-221500\\phase_receipts\\K05.json": "1da5a49de555d652aa2f44a2bdd63b81d4be14e5ee0f46b992b1c835b687fdf6",
+    "artifacts\\kamp-v2-k05-20261006-221500\\predictions.csv": "42a19cc73c5bdbef30c874f53131bd23e483e3ba3075c5f613c8f647a63a73c9",
+    "artifacts\\kamp-v2-k04-20261006-200000\\selection_lock.json": "2482b478b72568d88cd57f7cd2b43627632ebf7717106a085c19793101cf5a34",
+    "artifacts\\kamp-v2-k04-20261006-200000\\thresholds.json": "8940787afd0e648f6727c56e7b8069c9c815e0e73220706372446e3867dea722",
+    "artifacts\\kamp-v2-k03-20261006-190000\\fit_manifest.json": "607e2e6cdf3a6bae676ad1bd40ca73b1c53b6e4c56d420cdd703a88ee9fe2cbd",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77",
+    "artifacts\\kamp-v2-k03s-20261006-231500\\phase_receipts\\K03_SENSITIVITY.json": "48b062cbb4876730c53041d80b77170f052bc62e0f67906706eee8c80269da43",
+    "artifacts\\kamp-v2-k04s-20261006-233000\\phase_receipts\\K04_SENSITIVITY.json": "2b5523aeb84f1357e3408a249ad881c13c3fed1e7e88c18fe9af21ad56d24694",
+    "artifacts\\kamp-v2-k04s-20261006-233000\\thresholds.json": "db3d052fcc7e3e8fceb0578cc2f4b796b9706ebb9a98efbba8c595c349969aa0",
+    "artifacts\\kamp-v2-k04s-20261006-233000\\selection_lock.json": "4f40e1c5262416a0c569c75678cec944d1ac5711c92fa9e31d13bbffacbf3ae7"
+  },
+  "raw_sources": {
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+  },
+  "outputs_sha256": {
+    "ablation.csv": "cf0e2fcc8722bea43f9776db389d61b7c236d2a8dce910367ecdc0ac00d21b5b",
+    "condition_errors.csv": "45d1e831a091dbbd8496d921bcb21845a8b2243b42bb130daff33ffffc983007",
+    "condition_boundaries.json": "38916fe263226deb8cd02f47025350ab8331c376c589b40e0935ca31037469ef",
+    "error_case_manifest.csv": "b98d4802fdc8ca4cc0e6ffc128d837467df273b43219df9a2dd4b874651b098f",
+    "stress_results.csv": "3b85e7f85b651b7a6c6b1b7f2fd8137ec811f8ef723ffc91a8abac01f23c664e",
+    "stress_registry.json": "5b3d2e5e8dcead88289d82003d694a3e0f0060fd1d8a5f61fd45d51b40c4bc0f",
+    "precision_sensitivity.csv": "1eb8cff2a65f661bf9064b57e73075aa0dda858bcd992027e0ff4c38441c417b",
+    "external_replication_status.json": "34ffb134802ee5a5dd8fe10873c9b2028ba644ffe957b686f5d38f5edf9eed73",
+    "evaluation_notes.md": "56ceb766268c1da692e6864db6aa9af59e1f04fb5c4a8609aefa45f2dabc6002"
+  },
+  "checks": {
+    "K05_receipt_PASS": true,
+    "all_base_errors_traced": true,
+    "condition_boundaries_train_only": true,
+    "stress_labels_used": false,
+    "stress_thresholds_changed": false,
+    "ablation": "PASS_all_8",
+    "precision": "PASS_B1_A2_original_precision",
+    "test_lock_fixed": true,
+    "variant_selection_from_test": false,
+    "paderborn": "HOLD_external_gate"
+  },
+  "model_training_executed": false,
+  "thresholds_computed": false,
+  "test_evaluation_executed": true,
+  "failures": [],
+  "hold_reasons": [],
+  "paderborn_hold_rationale": "External Paderborn track remains HOLD because the K00 permitted-use/parser gate is unresolved; it is optional and does not block the KAMP PASS.",
+  "next": "K07 eligible"
+}

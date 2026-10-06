@@ -2,7 +2,7 @@
 
 **설계 기준:** [`docs/phase_design.md`](../docs/phase_design.md)  
 **선행 단계:** K02 PASS  
-**현재 상태:** NOT_STARTED  
+**현재 상태:** PASS (`kamp-v2-k03-20261006-190000`)  
 **목적:** 정상 train만으로 후보를 적합하고 A2 residual detector가 학습 내 잔차에 과적합하지 않도록 OOF 산출물을 만든다.
 
 ## 수행
@@ -25,3 +25,12 @@
 - **FAIL:** validation/test·이상 자료의 detector fit, 후보마다 다른 비교 표본을 사후 선택, OOF 행 누락 은폐.
 
 정밀도와 센서 ablation은 사전 정한 범위를 초과하지 않는다.
+
+## 실행 결과
+
+- 정상 train 창 779개에서 B0/B1/B2/A1/A2를 적합했다.
+- T2/T3/T4 블록별 선행 블록 적합으로 공통 OOF 540개/모델, 총 2,700개를 생성했다.
+- 모든 모델 수치 유효성 PASS; fit failure 0건
+- validation/test 및 이상 라벨은 fit에 사용하지 않았다.
+- threshold·test 평가는 K04/K05로 보류했다.
+- receipt: `artifacts/kamp-v2-k03-20261006-190000/phase_receipts/K03.json`

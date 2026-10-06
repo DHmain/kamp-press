@@ -1,0 +1,2 @@
+status,reason,folds
+HOLD,HOLD: K03 did not produce separate R1-R3 fitted model/threshold artifacts; no rolling result is imputed from the base lock.,"R1,R2,R3"

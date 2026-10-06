@@ -1,0 +1,55 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K03_ROLLING",
+  "status": "PASS",
+  "run_id": "kamp-v2-k03r-20261006-220000",
+  "parent_run_id": "kamp-v2-k02-20261006-180000",
+  "created_at": "2026-10-06T11:56:55.016107+00:00",
+  "command": "python scripts/run_kamp_v2_k03_rolling.py --k01-run-id kamp-v2-k01-20261006-173900 --k02-run-id kamp-v2-k02-20261006-180000 --run-id kamp-v2-k03r-20261006-220000 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k02-20261006-180000\\phase_receipts\\K02.json": "5d055bbb7ee42ea01158e88a0576cb0684b212b01c69426028748f0a5f189879",
+    "artifacts\\kamp-v2-k01-20261006-173900\\rolling_origin_manifest.csv": "4721db26910f14fa3de9f25d789ec4fc80b2095e93b369bc4ec6ac1ae066365b",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "raw_sources": {
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+  },
+  "outputs_sha256": {
+    "rolling_predictions.csv": "d25ad31c45b548b6e0c7d8d2603591807d63b42b792252ddbe537c4986831acb",
+    "rolling_fit_manifest.csv": "ca0f218ac6d53947c065c32b0699ce2d867b83cad6a77ce8e9cf306acd8273c5",
+    "rolling_diagnostics.csv": "8f81ff1c4e27d36bd49774121a1f6e2e2d9a5e7f084d5b7b16b8bd065ea608ad",
+    "fit_manifest.json": "1b59bae06797785c05edbb369f4a7122cc1092fb9ffe5cd53028cdf3978fffc1",
+    "thresholds_R1.json": "3eaf796e4889fd7eaf2219fbc6845b07b69de48fb109fdb434d402310784d845",
+    "thresholds_R2.json": "4afb3bf243c2db12ff95e4225b7fd6ac280578c6e4597f3228d7f6d31a4ed691",
+    "thresholds_R3.json": "26b8de0609f14ef3a703f3d9ddc7edfbc00571a88d38e7834ce2d8a0e421f5b0",
+    "models/R1_B0.joblib": "37572ab6539125bb6414c03aca8bba6d8406b0b54fff7f10862ed823aaae761f",
+    "models/R1_B1.joblib": "76b7d3254a52d84e872db595fe11c86b6dd54b911bdcfc13230f419186cb8b47",
+    "models/R1_B2.joblib": "39ccd7d56f2d96bb8546a22c456daee9e77d45cd1e6e2543741ea3028618e553",
+    "models/R1_A1.joblib": "2e0f326922d9a4bbe9a7469e96b28c824cb40b4c79e2258dc19479ff5090c7f3",
+    "models/R1_A2.joblib": "7979b9346bc0ae2ed75eb8fd7642a1c7e572806b254cbbe673ab3aacc01c00d6",
+    "models/R2_B0.joblib": "63a16fcaf10ea078865c85bf5c18472dba794529d592a87a3703c4f727cfaa2a",
+    "models/R2_B1.joblib": "197b937b057794dbef857990105a994f3d2383abaf4ba966cd0df94cd7d6d71c",
+    "models/R2_B2.joblib": "be6b8154e52d4c38d24d0cc61f427837878e9d343e14928d1c9bb9d44ccf9630",
+    "models/R2_A1.joblib": "1a49fbf63ff764c78ca24a245190b6fd27756896acd0a067ec752ec695765191",
+    "models/R2_A2.joblib": "38ae5e6e9aba3f2df4ccff6c4e81e7804066bcc73ac1b64a721ecec592b16c1d",
+    "models/R3_B0.joblib": "08fc5e8b9a5b6a68ca7b5b4698b80e438c12ed8336da6463201e8ac64fa1bceb",
+    "models/R3_B1.joblib": "18d4e6512c40be3cb729e38c27da8adf94c73de872a581c3299b72468f95a656",
+    "models/R3_B2.joblib": "2337b5ddb2730f3f20f02cb73a8020e028f5e64f3fd368cef7cfc2dc9edc29c1",
+    "models/R3_A1.joblib": "3479560e17a8a20582d2e5bd5092a95efa801c4b07648dd0e8748d7f95894a79",
+    "models/R3_A2.joblib": "ad81cb7fe31d4c31d60e8a80f58cba2932ad68b5c3651483a3d085ead0871448"
+  },
+  "checks": {
+    "normal_train_only": true,
+    "folds": "R1,R2,R3",
+    "group_mapping": "R1 G1->G2->G3; R2 G1+G2->G3->G4; R3 G1+G2+G3->G4->G5",
+    "validation_thresholds_only": true,
+    "all_scores_finite": true
+  },
+  "model_training_executed": true,
+  "thresholds_computed": true,
+  "test_evaluation_executed": false,
+  "elapsed_seconds": 15.56407380104065,
+  "failures": [],
+  "next": "K05 rolling evaluation eligible"
+}

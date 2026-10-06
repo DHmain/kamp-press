@@ -1,0 +1,11 @@
+variant,model_id,indices,precision,fit_windows,validation_windows,var_fit_rows,fit_split
+B1_upper_only,B1,0,6dp,779,248,10294,normal_train
+B1_lower_only,B1,1,6dp,779,248,10294,normal_train
+B1_current_only,B1,2,6dp,779,248,10294,normal_train
+B1_all,B1,0;1;2,6dp,779,248,10294,normal_train
+A2_upper_only,A2,0,6dp,779,248,10294,normal_train
+A2_lower_only,A2,1,6dp,779,248,10294,normal_train
+A2_current_only,A2,2,6dp,779,248,10294,normal_train
+A2_all,A2,0;1;2,6dp,779,248,10294,normal_train
+B1_original_precision,B1,0;1;2,original,779,248,10294,normal_train
+A2_original_precision,A2,0;1;2,original,779,248,10294,normal_train

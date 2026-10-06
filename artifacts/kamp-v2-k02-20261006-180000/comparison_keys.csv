@@ -1,0 +1,5 @@
+check_id,expected,observed,pass_,note,pass
+manual_feature_recompute,feature(toy),feature(toy copy),True,B0/M0/A1/A2,True
+support_positions,"t=3..19,n=17",n=17,True,first 3 are preparation support,True
+rounding_boundary,six decimals,"1.234568,-1.234568",True,K00 precision,True
+metadata_exclusion,sensor-only,AI0_Vibration+AI1_Vibration+AI2_Current,True,no labels/IDs/time positions,True

@@ -1,0 +1,216 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K03",
+  "models": [
+    "B0",
+    "B1",
+    "B2",
+    "A1",
+    "A2"
+  ],
+  "fit_records": [
+    {
+      "model_id": "B0",
+      "scope": "OOF",
+      "fit_blocks": "T1",
+      "score_block": "T2",
+      "fit_windows": 239,
+      "score_windows": 176,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B1",
+      "scope": "OOF",
+      "fit_blocks": "T1",
+      "score_block": "T2",
+      "fit_windows": 239,
+      "score_windows": 176,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B2",
+      "scope": "OOF",
+      "fit_blocks": "T1",
+      "score_block": "T2",
+      "fit_windows": 239,
+      "score_windows": 176,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "A1",
+      "scope": "OOF",
+      "fit_blocks": "T1",
+      "score_block": "T2",
+      "fit_windows": 239,
+      "score_windows": 176,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "A2",
+      "scope": "OOF",
+      "fit_blocks": "T1",
+      "score_block": "T2",
+      "fit_windows": 239,
+      "score_windows": 176,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B0",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2",
+      "score_block": "T3",
+      "fit_windows": 415,
+      "score_windows": 177,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B1",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2",
+      "score_block": "T3",
+      "fit_windows": 415,
+      "score_windows": 177,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B2",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2",
+      "score_block": "T3",
+      "fit_windows": 415,
+      "score_windows": 177,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "A1",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2",
+      "score_block": "T3",
+      "fit_windows": 415,
+      "score_windows": 177,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "A2",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2",
+      "score_block": "T3",
+      "fit_windows": 415,
+      "score_windows": 177,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B0",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2+T3",
+      "score_block": "T4",
+      "fit_windows": 592,
+      "score_windows": 187,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B1",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2+T3",
+      "score_block": "T4",
+      "fit_windows": 592,
+      "score_windows": 187,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B2",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2+T3",
+      "score_block": "T4",
+      "fit_windows": 592,
+      "score_windows": 187,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "A1",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2+T3",
+      "score_block": "T4",
+      "fit_windows": 592,
+      "score_windows": 187,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "A2",
+      "scope": "OOF",
+      "fit_blocks": "T1+T2+T3",
+      "score_block": "T4",
+      "fit_windows": 592,
+      "score_windows": 187,
+      "fit_split": "normal_train",
+      "detector_fit_source": "prior_blocks_only"
+    },
+    {
+      "model_id": "B0",
+      "scope": "FINAL",
+      "fit_blocks": "T1+T2+T3+T4",
+      "score_block": "none",
+      "fit_windows": 779,
+      "score_windows": 0,
+      "fit_split": "normal_train",
+      "detector_fit_source": "normal_train_only"
+    },
+    {
+      "model_id": "B1",
+      "scope": "FINAL",
+      "fit_blocks": "T1+T2+T3+T4",
+      "score_block": "none",
+      "fit_windows": 779,
+      "score_windows": 0,
+      "fit_split": "normal_train",
+      "detector_fit_source": "normal_train_only"
+    },
+    {
+      "model_id": "B2",
+      "scope": "FINAL",
+      "fit_blocks": "T1+T2+T3+T4",
+      "score_block": "none",
+      "fit_windows": 779,
+      "score_windows": 0,
+      "fit_split": "normal_train",
+      "detector_fit_source": "normal_train_only"
+    },
+    {
+      "model_id": "A1",
+      "scope": "FINAL",
+      "fit_blocks": "T1+T2+T3+T4",
+      "score_block": "none",
+      "fit_windows": 779,
+      "score_windows": 0,
+      "fit_split": "normal_train",
+      "detector_fit_source": "normal_train_only"
+    },
+    {
+      "model_id": "A2",
+      "scope": "FINAL",
+      "fit_blocks": "T1+T2+T3+T4",
+      "score_block": "none",
+      "fit_windows": 779,
+      "score_windows": 0,
+      "fit_split": "normal_train",
+      "detector_fit_source": "normal_train_only"
+    }
+  ],
+  "normal_train_windows": 779,
+  "oof_blocks": "T2,T3,T4",
+  "thresholds_or_test": false
+}

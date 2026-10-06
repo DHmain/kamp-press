@@ -1,0 +1,9 @@
+{
+  "future_append_invariance": true,
+  "other_segment_invariance": true,
+  "label_and_id_invariance": true,
+  "boundary_crossings": 0,
+  "forbidden_model_columns_used": [],
+  "fit_scope": "none in K02; production scaler/VAR fit deferred to normal-train-only K03",
+  "pass": true
+}

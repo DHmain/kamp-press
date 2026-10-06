@@ -1,0 +1,49 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K02",
+  "status": "PASS",
+  "run_id": "kamp-v2-k02-20261006-180000",
+  "parent_run_id": "kamp-v2-k01-20261006-173900",
+  "parent_receipt_sha256": "fd4d8175d3a68baeabd94e1e1d593e0e4cff6b46394548a4902be637559ddd2d",
+  "created_at": "2026-10-06T11:38:37.882825+00:00",
+  "command": "python scripts/run_kamp_v2_k02.py --k01-run-id kamp-v2-k01-20261006-173900 --run-id kamp-v2-k02-20261006-180000 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k01-20261006-173900\\phase_receipts\\K01.json": "fd4d8175d3a68baeabd94e1e1d593e0e4cff6b46394548a4902be637559ddd2d",
+    "artifacts\\kamp-v2-k01-20261006-173900\\segment_manifest.csv": "9f066a694a8fb22b4d15524c2326591e34def5cf6e774cfbcccb5569ae174b2d",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77",
+    "artifacts\\kamp-v2-k01-20261006-173900\\reuse_verification.json": "7a9c3def0681ca27a8a09964f84afb4171592a7e13bea11ec49c5e5ad2794653"
+  },
+  "raw_sources": {
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e"
+  },
+  "code_snapshot_sha256": {
+    "scripts/run_kamp_v2_k02.py": "38c36fcb7230e562f83dec05750eb6d05e8b2ad5a2d6ddff109a6ad534b14a56",
+    "phases/phase_k02.md": "2db611ca9dd4afc2f0fc04025fc9534a425a8481badfa2e96067c5a5768c0ec6",
+    "docs/phase_design.md": "091865275fea1f5ab45f7018b161b8ed8c0a46203fe495b0e953da0e6e55c9a1"
+  },
+  "outputs_sha256": {
+    "window_manifest.csv": "6894edb4187ffccca151000e7719b9f2948bbda28d1a70f1cd5e8a8ddb8f768b",
+    "feature_schema.json": "90baf8c68ba1f882f99667af79da3b2cfae64485d017e579399716c54e13a3e5",
+    "comparison_keys.csv": "0e92730ed7e2bac39e23637f6ca209cdebe87282c35730cbf265635082d01b50",
+    "psd_parseval.csv": "178549e282fb4f7e5137875aebf475e1ab3593b6f4224f205bb2abfcae0e0d06",
+    "causality_checks.json": "a432d7bf3bfa1bdce5433e6efc96b38929bfe912930951974d5cffaae99e93c4",
+    "stress_registry.json": "815d7a7eca94b7f2466963df7ab83b8cd6e83d71ba6bb71d548eaf15f778a931",
+    "e00_report.md": "7fe2cf1fd9a49bc3c6d68a7e43e8e7c9aaaaccfcc8196cd402b5ae82dec4ad21"
+  },
+  "checks": {
+    "K01_receipt_PASS": true,
+    "valid_windows": 1326,
+    "short_segments_excluded": 155,
+    "boundary_crossings": 0,
+    "max_parseval_error": 4.3655745685100555e-11,
+    "manual_feature_checks": true,
+    "future_metadata_leakage": true,
+    "fit_scope_locked_to_K03": true
+  },
+  "model_training_executed": false,
+  "thresholds_computed": false,
+  "test_evaluation_executed": false,
+  "failures": [],
+  "next": "K03 eligible; start normal-train-only fitting"
+}

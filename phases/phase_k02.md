@@ -2,7 +2,7 @@
 
 **설계 기준:** [`docs/phase_design.md`](../docs/phase_design.md)  
 **선행 단계:** K01 PASS  
-**현재 상태:** NOT_STARTED  
+**현재 상태:** PASS (`kamp-v2-k02-20261006-180000`)  
 **목적:** 창·특징 구현, 데이터 경계, 인과성과 PSD 재현을 학습 전 검증한다.
 
 ## 수행
@@ -25,3 +25,11 @@
 - **FAIL:** 미래 정보·라벨/ID 입력·경계 통과 창 또는 평가자료 fit 발견.
 
 K02 PASS 전에 K03 학습을 시작하지 않는다.
+
+## 실행 결과
+
+- 유효 창 1,326개, 짧은 구간 제외 155개, 경계 교차 0개
+- 최대 Parseval 오차 `4.3655745685100555e-11`
+- 수동 특징·반올림·metadata 누수 검사 PASS
+- 학습·threshold·test 평가는 실행하지 않음
+- receipt: `artifacts/kamp-v2-k02-20261006-180000/phase_receipts/K02.json`

@@ -1,0 +1,36 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K04_SENSITIVITY",
+  "run_id": "kamp-v2-k04s-20261006-233000",
+  "parent_run_id": "kamp-v2-k03s-20261006-231500",
+  "locked_at": "2026-10-06T12:18:15.225132+00:00",
+  "variants": [
+    "A2_all",
+    "A2_current_only",
+    "A2_lower_only",
+    "A2_original_precision",
+    "A2_upper_only",
+    "B1_all",
+    "B1_current_only",
+    "B1_lower_only",
+    "B1_original_precision",
+    "B1_upper_only"
+  ],
+  "fit_source": "K03 sensitivity normal_train only",
+  "threshold_source": "normal validation only",
+  "q": {
+    "primary": 0.99,
+    "sensitivity": [
+      0.95,
+      0.975
+    ]
+  },
+  "input_hashes": {
+    "K03_SENSITIVITY_receipt": "48b062cbb4876730c53041d80b77170f052bc62e0f67906706eee8c80269da43",
+    "K03_SENSITIVITY_fit_manifest": "faaf41141aa26ff6224877c41fcc94c5dca915bf033470f45fad75c22d593dd5",
+    "K01_split_manifest": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "post_hoc": false,
+  "selection_after_test": false,
+  "test_used": false
+}

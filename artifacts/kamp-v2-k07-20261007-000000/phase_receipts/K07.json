@@ -1,0 +1,40 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K07",
+  "status": "PASS",
+  "run_id": "kamp-v2-k07-20261007-000000",
+  "parent_run_id": "kamp-v2-k06-20261006-234500",
+  "created_at": "2026-10-06T12:23:52.356882+00:00",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k00-20261006-171825\\phase_receipts\\K00.json": "c710d49ac6fde7c0dfd5652128f29b9539e0410f624ceda3a3800ecc78515018",
+    "artifacts\\kamp-v2-k01-20261006-173900\\phase_receipts\\K01.json": "fd4d8175d3a68baeabd94e1e1d593e0e4cff6b46394548a4902be637559ddd2d",
+    "artifacts\\kamp-v2-k02-20261006-180000\\phase_receipts\\K02.json": "5d055bbb7ee42ea01158e88a0576cb0684b212b01c69426028748f0a5f189879",
+    "artifacts\\kamp-v2-k03-20261006-190000\\phase_receipts\\K03.json": "4c2e791a0c8b7bba3c7b40d4ecf852395e507da8a47aea33a0ac78aee3d8b319",
+    "artifacts\\kamp-v2-k04-20261006-200000\\phase_receipts\\K04.json": "12f26afc4866d22ade60317dbd6e172fa395bd0a6a9a3bcb4be677688077eb42",
+    "artifacts\\kamp-v2-k05-20261006-221500\\phase_receipts\\K05.json": "1da5a49de555d652aa2f44a2bdd63b81d4be14e5ee0f46b992b1c835b687fdf6",
+    "artifacts\\kamp-v2-k06-20261006-234500\\phase_receipts\\K06.json": "e39c3c58be7280989e2f6db159db135bb541fbe2fb1e95093d4c2abb5805ca49",
+    "artifacts\\kamp-v2-k03s-20261006-231500\\phase_receipts\\K03_SENSITIVITY.json": "48b062cbb4876730c53041d80b77170f052bc62e0f67906706eee8c80269da43",
+    "artifacts\\kamp-v2-k04s-20261006-233000\\phase_receipts\\K04_SENSITIVITY.json": "2b5523aeb84f1357e3408a249ad881c13c3fed1e7e88c18fe9af21ad56d24694"
+  },
+  "outputs_sha256": {
+    "final_report.md": "ed048fea8e404460aa297745c97aa389782707be4fd97ebb060e0c5b59a51b08",
+    "rubric_evidence.csv": "0659d159b350e8e1676dac8e02f2abd7a39cf9b6c7df451ecfe8855d68de61f7",
+    "reproducibility_report.md": "0b78de4d727167e562ce3144ee3686f576a172e14affe0058c5ed02de1f13e64",
+    "field_use_proposal.md": "74a832d66cdd7a50e2236cb4c9e7a247774a7d6781de11316788f174d09ceee0",
+    "artifact_index.csv": "e64f6c78ae88065cad8525b10aa157d4c0479e34d71590496027558cb065fd78"
+  },
+  "checks": {
+    "K06_receipt_PASS": true,
+    "sensitivity_receipts_PASS": true,
+    "paderborn": "HOLD_external_gate",
+    "artifact_index_created": true,
+    "reproducibility_report_created": true,
+    "test_selection_or_tuning_in_K07": false
+  },
+  "hold_reasons": [],
+  "limitations": [
+    "Paderborn permitted-use/parser gate unresolved",
+    "offline research evaluation; no deployment claim"
+  ],
+  "next": "KAMP v2 execution complete; K07 PASS"
+}

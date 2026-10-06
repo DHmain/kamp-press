@@ -1,0 +1,51 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K06",
+  "status": "HOLD",
+  "run_id": "kamp-v2-k06-20261006-230000",
+  "parent_run_id": "kamp-v2-k05-20261006-221500",
+  "created_at": "2026-10-06T12:01:19.593344+00:00",
+  "command": "python scripts/run_kamp_v2_k06.py --k01-run-id kamp-v2-k01-20261006-173900 --k02-run-id kamp-v2-k02-20261006-180000 --k03-run-id kamp-v2-k03-20261006-190000 --k04-run-id kamp-v2-k04-20261006-200000 --k05-run-id kamp-v2-k05-20261006-221500 --run-id kamp-v2-k06-20261006-230000 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k05-20261006-221500\\phase_receipts\\K05.json": "1da5a49de555d652aa2f44a2bdd63b81d4be14e5ee0f46b992b1c835b687fdf6",
+    "artifacts\\kamp-v2-k05-20261006-221500\\predictions.csv": "42a19cc73c5bdbef30c874f53131bd23e483e3ba3075c5f613c8f647a63a73c9",
+    "artifacts\\kamp-v2-k04-20261006-200000\\selection_lock.json": "2482b478b72568d88cd57f7cd2b43627632ebf7717106a085c19793101cf5a34",
+    "artifacts\\kamp-v2-k04-20261006-200000\\thresholds.json": "8940787afd0e648f6727c56e7b8069c9c815e0e73220706372446e3867dea722",
+    "artifacts\\kamp-v2-k03-20261006-190000\\fit_manifest.json": "607e2e6cdf3a6bae676ad1bd40ca73b1c53b6e4c56d420cdd703a88ee9fe2cbd",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "raw_sources": {
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+  },
+  "outputs_sha256": {
+    "ablation.csv": "aa04c311729b13d1a1f85c995759172c89db291ece15eed7387b9c6415ed9b73",
+    "condition_errors.csv": "45d1e831a091dbbd8496d921bcb21845a8b2243b42bb130daff33ffffc983007",
+    "condition_boundaries.json": "38916fe263226deb8cd02f47025350ab8331c376c589b40e0935ca31037469ef",
+    "error_case_manifest.csv": "b98d4802fdc8ca4cc0e6ffc128d837467df273b43219df9a2dd4b874651b098f",
+    "stress_results.csv": "3b85e7f85b651b7a6c6b1b7f2fd8137ec811f8ef723ffc91a8abac01f23c664e",
+    "stress_registry.json": "5b3d2e5e8dcead88289d82003d694a3e0f0060fd1d8a5f61fd45d51b40c4bc0f",
+    "precision_sensitivity.csv": "585b04dacae5c327983f0daefd22ec81e76d0227e2c59e07526ad83349b726d9",
+    "external_replication_status.json": "34ffb134802ee5a5dd8fe10873c9b2028ba644ffe957b686f5d38f5edf9eed73",
+    "evaluation_notes.md": "1ff38c56028091eccdf50c2cb4438093f72ed889627613a1ed464860e2544cf7"
+  },
+  "checks": {
+    "K05_receipt_PASS": true,
+    "all_base_errors_traced": true,
+    "condition_boundaries_train_only": true,
+    "stress_labels_used": false,
+    "stress_thresholds_changed": false,
+    "ablation": "HOLD_missing_prelocked_artifacts",
+    "precision": "HOLD_missing_prelocked_artifacts",
+    "paderborn": "HOLD_external_gate"
+  },
+  "model_training_executed": false,
+  "thresholds_computed": false,
+  "test_evaluation_executed": false,
+  "failures": [],
+  "hold_reasons": [
+    "pre-locked sensor-ablation fit/threshold artifacts unavailable",
+    "pre-locked original-precision fit/threshold artifacts unavailable"
+  ],
+  "next": "Reconstruct K03/K04 ablation and original-precision artifacts before K06 PASS"
+}

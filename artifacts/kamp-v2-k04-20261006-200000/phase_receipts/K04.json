@@ -1,0 +1,53 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K04",
+  "status": "PASS",
+  "run_id": "kamp-v2-k04-20261006-200000",
+  "parent_run_id": "kamp-v2-k03-20261006-190000",
+  "parent_receipt_sha256": "4c2e791a0c8b7bba3c7b40d4ecf852395e507da8a47aea33a0ac78aee3d8b319",
+  "created_at": "2026-10-06T11:47:27.013910+00:00",
+  "command": "python scripts/run_kamp_v2_k04.py --k01-run-id kamp-v2-k01-20261006-173900 --k02-run-id kamp-v2-k02-20261006-180000 --k03-run-id kamp-v2-k03-20261006-190000 --run-id kamp-v2-k04-20261006-200000 --raw-dir C:\\Users\\DHan\\Downloads\\data\\raw",
+  "inputs_sha256": {
+    "artifacts\\kamp-v2-k03-20261006-190000\\phase_receipts\\K03.json": "4c2e791a0c8b7bba3c7b40d4ecf852395e507da8a47aea33a0ac78aee3d8b319",
+    "artifacts\\kamp-v2-k03-20261006-190000\\fit_manifest.json": "607e2e6cdf3a6bae676ad1bd40ca73b1c53b6e4c56d420cdd703a88ee9fe2cbd",
+    "artifacts\\kamp-v2-k02-20261006-180000\\feature_schema.json": "90baf8c68ba1f882f99667af79da3b2cfae64485d017e579399716c54e13a3e5",
+    "artifacts\\kamp-v2-k01-20261006-173900\\split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "raw_sources": {
+    "outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7"
+  },
+  "code_snapshot_sha256": {
+    "scripts/run_kamp_v2_k04.py": "85c50c40923a2987a90e57b67b82e36b2b201e7238a42328a1bc80a601aeb0c2",
+    "phases/phase_k04.md": "7eb09248b0e4a85c53b24fbce8afed5b7c0f3401b452e09ddcccedc3f7ca34c1",
+    "docs/phase_design.md": "5d7596af0ef48a9c87c32b3d3d5713d9d5cd849c6b3356990714a5645b47818a"
+  },
+  "outputs_sha256": {
+    "validation_predictions.csv": "de339415666826d7321073d3fa70258a808b44c3c79002090b48cd074207f6b5",
+    "thresholds.json": "8940787afd0e648f6727c56e7b8069c9c815e0e73220706372446e3867dea722",
+    "reference_model_rationale.md": "77e9e1ffe4572a05df51a4d50ba7c0158c5e1089af01b8b87a949a9d5b8d31a1",
+    "selection_lock.json": "2482b478b72568d88cd57f7cd2b43627632ebf7717106a085c19793101cf5a34"
+  },
+  "checks": {
+    "K03_receipt_PASS": true,
+    "validation_only": true,
+    "validation_windows": 248,
+    "all_models_finite": true,
+    "all_models_non_degenerate": true,
+    "primary_q": 0.99,
+    "sensitivity_q": [
+      0.95,
+      0.975
+    ],
+    "reference_model": "B1",
+    "winner_selection_by_validation_FPR": false,
+    "test_or_anomaly_used": false,
+    "selection_lock_created": true
+  },
+  "model_training_executed": false,
+  "thresholds_computed": true,
+  "test_evaluation_executed": false,
+  "elapsed_seconds": 2.4117677211761475,
+  "failures": [],
+  "next": "K05 eligible; evaluate frozen models and thresholds on fixed test"
+}

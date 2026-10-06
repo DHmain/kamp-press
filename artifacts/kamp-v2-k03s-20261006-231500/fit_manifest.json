@@ -1,0 +1,118 @@
+{
+  "phase": "K03_SENSITIVITY",
+  "variants": [
+    "B1_upper_only",
+    "B1_lower_only",
+    "B1_current_only",
+    "B1_all",
+    "A2_upper_only",
+    "A2_lower_only",
+    "A2_current_only",
+    "A2_all",
+    "B1_original_precision",
+    "A2_original_precision"
+  ],
+  "normal_train_only": true,
+  "fit_records": [
+    {
+      "variant": "B1_upper_only",
+      "model_id": "B1",
+      "indices": "0",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "B1_lower_only",
+      "model_id": "B1",
+      "indices": "1",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "B1_current_only",
+      "model_id": "B1",
+      "indices": "2",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "B1_all",
+      "model_id": "B1",
+      "indices": "0;1;2",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "A2_upper_only",
+      "model_id": "A2",
+      "indices": "0",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "A2_lower_only",
+      "model_id": "A2",
+      "indices": "1",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "A2_current_only",
+      "model_id": "A2",
+      "indices": "2",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "A2_all",
+      "model_id": "A2",
+      "indices": "0;1;2",
+      "precision": "6dp",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "B1_original_precision",
+      "model_id": "B1",
+      "indices": "0;1;2",
+      "precision": "original",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    },
+    {
+      "variant": "A2_original_precision",
+      "model_id": "A2",
+      "indices": "0;1;2",
+      "precision": "original",
+      "fit_windows": 779,
+      "validation_windows": 248,
+      "var_fit_rows": 10294,
+      "fit_split": "normal_train"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "normal train windows",
+  "quantiles": {
+    "q25_q75": {
+      "vibration_rms": [
+        0.05814936435770557,
+        0.12922509706784452
+      ],
+      "current_mean": [
+        -15.827175224999998,
+        17.26687735
+      ]
+    }
+  },
+  "features": "analysis-only; not model input"
+}

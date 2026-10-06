@@ -1,0 +1,9 @@
+status,model_id,scope,reason
+HOLD,B1,upper_only,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,B1,lower_only,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,B1,current_only,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,B1,all,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,A2,upper_only,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,A2,lower_only,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,A2,current_only,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used
+HOLD,A2,all,K03/K04 did not produce pre-locked sensor-ablation fit and threshold artifacts; no post-test substitute used

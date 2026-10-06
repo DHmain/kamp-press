@@ -1,0 +1,57 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K04",
+  "run_id": "kamp-v2-k04-20261006-200000",
+  "parent_run_id": "kamp-v2-k03-20261006-190000",
+  "locked_at": "2026-10-06T11:47:27.002200+00:00",
+  "reference_model": "B1",
+  "candidate_models": [
+    "B0",
+    "B1",
+    "B2",
+    "A1",
+    "A2"
+  ],
+  "fit_source": "K03 normal_train only",
+  "threshold_source": "normal validation only",
+  "split_scope": {
+    "normal_train": 359,
+    "normal_validation": 120,
+    "normal_test": 120,
+    "anomaly": "test-only and not read"
+  },
+  "policies": {
+    "primary": "P0",
+    "auxiliary": "P1"
+  },
+  "q": {
+    "primary": 0.99,
+    "sensitivity": [
+      0.95,
+      0.975
+    ]
+  },
+  "model_hashes": {
+    "models/B0.joblib": "1023c4fd7b8490d203205ad642aeea4458d07f0ff235fe0850322fb7a7f7b579",
+    "models/B1.joblib": "0244b44ab9c4c307ab342ee23f4e0421636144189b88d737882e38349acc8291",
+    "models/B2.joblib": "6351021c4f41ec08ac004287ba080b00bdffc21f00bb62b6e22bc8a07a593575",
+    "models/A1.joblib": "c0800e612ed9ecf1795a6a179be69c1ed8cc5f6e93d7b429c811811cff9de5fa",
+    "models/A2.joblib": "38e5ac4b4540f477a97d7b22fa9a220b66b958fbe21d869250d8c59cd45c3123"
+  },
+  "input_hashes": {
+    "K03_receipt": "4c2e791a0c8b7bba3c7b40d4ecf852395e507da8a47aea33a0ac78aee3d8b319",
+    "K03_fit_manifest": "607e2e6cdf3a6bae676ad1bd40ca73b1c53b6e4c56d420cdd703a88ee9fe2cbd",
+    "K02_feature_schema": "90baf8c68ba1f882f99667af79da3b2cfae64485d017e579399716c54e13a3e5",
+    "K01_split_manifest": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77"
+  },
+  "post_hoc": true,
+  "selection_after_test": false,
+  "scope_locked": {
+    "core_five": true,
+    "sensor_ablation": true,
+    "precision_sensitivity": true,
+    "stress_12": true,
+    "paderborn_optional": "HOLD"
+  },
+  "probability_claim": false
+}

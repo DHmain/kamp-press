@@ -1,0 +1,11 @@
+status,variant,model_id,scope,test_windows,normal_windows,anomaly_windows,normal_fpr,anomaly_capture,f1,eligible_anomaly_segments,caught_anomaly_segments,threshold_q,selection_from_test
+PASS,B1_upper_only,B1,upper_only,299,263,36,0.0038022813688212928,0.75,0.8437499999999999,13,12,0.99,False
+PASS,B1_lower_only,B1,lower_only,299,263,36,0.0,0.8888888888888888,0.9411764705882353,13,13,0.99,False
+PASS,B1_current_only,B1,current_only,299,263,36,0.015209125475285171,0.6388888888888888,0.7301587301587301,13,11,0.99,False
+PASS,B1_all,B1,all,299,263,36,0.0,1.0,1.0,13,13,0.99,False
+PASS,A2_upper_only,A2,upper_only,299,263,36,0.0038022813688212928,0.8611111111111112,0.911764705882353,13,12,0.99,False
+PASS,A2_lower_only,A2,lower_only,299,263,36,0.0038022813688212928,0.9722222222222222,0.9722222222222222,13,13,0.99,False
+PASS,A2_current_only,A2,current_only,299,263,36,0.0,1.0,1.0,13,13,0.99,False
+PASS,A2_all,A2,all,299,263,36,0.0076045627376425855,1.0,0.972972972972973,13,13,0.99,False
+PASS,B1_original_precision,B1,original_precision,299,263,36,0.0,1.0,1.0,13,13,0.99,False
+PASS,A2_original_precision,A2,original_precision,299,263,36,0.0076045627376425855,1.0,0.972972972972973,13,13,0.99,False

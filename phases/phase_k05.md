@@ -2,7 +2,7 @@
 
 **설계 기준:** [`docs/phase_design.md`](../docs/phase_design.md)  
 **선행 단계:** K04 PASS 및 잠금 hash 확인  
-**현재 상태:** NOT_STARTED  
+**현재 상태:** PASS (`kamp-v2-k05-20261006-221500`)  
 **목적:** 동결된 모델·threshold·정책을 KAMP test에 한 번 적용해 오경보·포착·coverage를 평가한다.
 
 ## 수행
@@ -24,3 +24,13 @@
 - **FAIL:** test 결과를 이용한 모델·특징·threshold 변경 또는 point adjustment.
 
 개선은 연구 결과이지 Phase 통과 기준이 아니다. 성능이 낮아도 잠금·계산·보고가 타당하면 PASS할 수 있다.
+
+## 실행 결과
+
+- K04 lock hash를 검증하고 이상 라벨 결합 전에 299개 test 창의 점수를 계산했다.
+- B0/B1/B2/A1/A2, 혼동행렬, F1/FPR, anomaly window capture, segment coverage, paired effects를 생성했다.
+- point adjustment는 적용하지 않았고 test 결과로 모델·threshold를 변경하지 않았다.
+- R1/R2/R3 보완 run `kamp-v2-k03r-20261006-220000`의 fold별 모델·validation threshold를 사용해 rolling 표를 완성했다.
+- receipt: `artifacts/kamp-v2-k05-20261006-210000/phase_receipts/K05.json`
+
+- 최종 receipt: `artifacts/kamp-v2-k05-20261006-221500/phase_receipts/K05.json`

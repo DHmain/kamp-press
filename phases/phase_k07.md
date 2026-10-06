@@ -2,7 +2,7 @@
 
 **설계 기준:** [`docs/phase_design.md`](../docs/phase_design.md)  
 **선행 단계:** K06 PASS. 선택 외부 트랙은 PASS/HOLD/SKIP 사유가 기록되어야 한다.  
-**현재 상태:** NOT_STARTED  
+**현재 상태:** PASS (`kamp-v2-k07-20261007-000000`; Paderborn subtrack HOLD)  
 **목적:** 연구 결과·한계·재현 명령과 서면 평가 증거를 묶어 실제 사용 범위를 제안한다.
 
 ## 수행
@@ -16,6 +16,12 @@
 ## 산출물
 
 `final_report.md`, `rubric_evidence.csv`, `reproducibility_report.md`, `field_use_proposal.md`, `artifact_index.csv`, `phase_receipts/K07.json`.
+
+## 실행 결과
+
+K06 PASS receipt와 K00~K06 receipt chain을 검증하고, 37개 산출물의 SHA-256 artifact index, 최종 보고서, rubric evidence, 재현성 보고서와 field-use proposal을 생성했다. K07은 모델 적합이나 threshold tuning을 수행하지 않았으며, Paderborn HOLD를 명시적 제한으로 보존했다.
+
+receipt: `artifacts/kamp-v2-k07-20261007-000000/phase_receipts/K07.json`
 
 ## 통과 기준
 

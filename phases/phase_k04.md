@@ -2,7 +2,7 @@
 
 **설계 기준:** [`docs/phase_design.md`](../docs/phase_design.md)  
 **선행 단계:** K03 PASS 또는 새 protocol에 근거를 남긴 축소 범위  
-**현재 상태:** NOT_STARTED  
+**현재 상태:** PASS (`kamp-v2-k04-20261006-200000`)  
 **목적:** 정상 validation만으로 threshold를 계산하고 후보·보조실험·평가 절차를 잠근다.
 
 ## 수행
@@ -24,3 +24,12 @@
 - **FAIL:** 이상 test 또는 test 결과로 threshold·후보·분석범위를 선택·보정.
 
 B1 실패 시 대체 모델로 조용히 교체하지 않는다. 정상 percentile은 고장확률이 아니다.
+
+## 실행 결과
+
+- 정상 validation 248개 창에서 B0/B1/B2/A1/A2 점수를 생성했다.
+- q=.99 주 threshold와 q=.95/.975 민감도 threshold를 잠갔다.
+- `score > threshold`, P0 주 경보, P1 연속 2회 보조 경보를 고정했다.
+- B1을 사전 지정 reference로 유지했으며 validation FPR 승자선정은 하지 않았다.
+- 이상 test와 test 결과는 threshold·후보·범위 결정에 사용하지 않았다.
+- receipt: `artifacts/kamp-v2-k04-20261006-200000/phase_receipts/K04.json`

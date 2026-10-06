@@ -1,0 +1,16 @@
+fold,model_id,finite,validation_score_count,test_score_count
+R1,B0,True,236,246
+R1,B1,True,236,246
+R1,B2,True,236,246
+R1,A1,True,236,246
+R1,A2,True,236,246
+R2,B0,True,246,248
+R2,B1,True,246,248
+R2,B2,True,246,248
+R2,A1,True,246,248
+R2,A2,True,246,248
+R3,B0,True,248,259
+R3,B1,True,248,259
+R3,B2,True,248,259
+R3,A1,True,248,259
+R3,A2,True,248,259

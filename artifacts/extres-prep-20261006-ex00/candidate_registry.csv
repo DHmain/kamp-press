@@ -1,0 +1,11 @@
+model_id,features,scoring,role,enabled,fit_scope,select_scope
+ROBUST,M0,robust_max,baseline,True,normal_train,normal_validation
+M0,raw_mean_ac_rms,distance,primary_baseline,True,normal_train,normal_validation
+M1,persistence_residual_mean_ac_rms,distance,decomposition,True,normal_train,normal_validation
+M2,AR3_residual_mean_ac_rms,distance,decomposition,True,normal_train,normal_validation
+M3,VAR3_residual_mean_ac_rms,distance,decomposition,True,normal_train,normal_validation
+M4,M0_plus_M3,distance,primary_challenger,True,normal_train,normal_validation
+M0+D,M0_plus_M1,distance,dimension_difference_control,True,normal_train,normal_validation
+S0-R,innovation_mean_ac_rms,distance,optional_state,True,normal_train,normal_validation
+S0-C,M0_plus_innovation,distance,optional_state,True,normal_train,normal_validation
+S0-N,mean_prior_NIS,native,optional_state,True,normal_train,normal_validation

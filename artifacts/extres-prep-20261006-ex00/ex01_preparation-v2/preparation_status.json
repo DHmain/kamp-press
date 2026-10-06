@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "EX01": "NOT_STARTED",
+  "paderborn_archives": 32,
+  "healthy": 6,
+  "damaged": 26,
+  "records": 2560,
+  "archive_listing_failures": [],
+  "new_archive": {
+    "path": "data/external/Paderborn Bearing Dataset/KA08.rar",
+    "sha256": "aa5c16a379859f67018e23818d671bd12a5c820eb75d02d3a037a16b8a06fd7f",
+    "source": "https://groups.uni-paderborn.de/kat/BearingDataCenter/KA08.rar"
+  },
+  "remaining": [
+    "all_sensor_integrity_and_timestamps",
+    "KAMP_audit_and_split",
+    "sensor_physics_manifest"
+  ],
+  "parent_EX00_sha256": "f678224c64f4b5d1cb8be202b88e7058e25823d0be27cb1dc264d82b00100024",
+  "model_training_executed": false
+}

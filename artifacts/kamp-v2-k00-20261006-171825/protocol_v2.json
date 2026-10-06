@@ -1,0 +1,281 @@
+﻿{
+    "protocol_id":  "kamp-residual-v2",
+    "run_id":  "kamp-v2-k00-20261006-171825",
+    "phase":  "K00",
+    "created_at":  "2026-10-06T17:18:25.9446138+09:00",
+    "status":  "PASS",
+    "post_hoc":  true,
+    "change_reason":  "review_driven_redesign",
+    "prior_eda_access":  true,
+    "prior_evaluation_access":  true,
+    "scope":  "KAMP primary; optional Paderborn method replication only; no KAMP weight transfer or actual fault probability claim",
+    "input_columns":  [
+                          "AI0_Vibration",
+                          "AI1_Vibration",
+                          "AI2_Current"
+                      ],
+    "timestamp_role":  [
+                           "ordering",
+                           "segment_boundary",
+                           "window_end_only"
+                       ],
+    "forbidden_model_inputs":  [
+                                   "label",
+                                   "Equipment_state",
+                                   "filename",
+                                   "row_number",
+                                   "source",
+                                   "segment_id",
+                                   "time_position",
+                                   "precision_residual",
+                                   "posthoc_columns"
+                               ],
+    "source_policy":  "read_only",
+    "duplicate_policy":  "remove only identical timestamp+three sensors+label rows from derived data",
+    "time_policy":  {
+                        "nominal_interval_seconds":  0.1,
+                        "new_segment_if_abs_deviation_seconds_greater_or_equal":  1E-08,
+                        "preserve_source_order":  true,
+                        "no_interpolation":  true,
+                        "no_cross_segment_windows":  true,
+                        "no_short_segment_padding":  true
+                    },
+    "preprocessing":  {
+                          "primary_decimal_places":  6,
+                          "implementation":  "JavaScript Number(Number(value).toFixed(6))",
+                          "nonfinite":  "mark invalid, exclude from score, report coverage; no clipping",
+                          "precision_sensitivity":  "original stored precision, separate full pipeline refit"
+                      },
+    "split":  {
+                  "normal_segments":  {
+                                          "train":  359,
+                                          "validation":  120,
+                                          "test":  120
+                                      },
+                  "anomaly_segments":  "all 21 test-only",
+                  "window_length_points":  20,
+                  "hop_points":  10,
+                  "rolling_groups":  [
+                                         120,
+                                         120,
+                                         120,
+                                         120,
+                                         119
+                                     ],
+                  "rolling_folds":  [
+                                        {
+                                            "train":  "G1",
+                                            "validation":  "G2",
+                                            "test":  "G3"
+                                        },
+                                        {
+                                            "train":  "G1+G2",
+                                            "validation":  "G3",
+                                            "test":  "G4"
+                                        },
+                                        {
+                                            "train":  "G1+G2+G3",
+                                            "validation":  "G4",
+                                            "test":  "G5"
+                                        }
+                                    ],
+                  "rolling_inner_blocks":  "four chronological near-equal blocks; earlier blocks receive remainder; expanding-origin OOF"
+              },
+    "comparison_key":  [
+                           "dataset",
+                           "protocol_id",
+                           "fold",
+                           "segment_id",
+                           "window_end"
+                       ],
+    "min_common_coverage":  0.98,
+    "coverage_rule":  "technical comparability gate, not statistical success criterion",
+    "features":  {
+                     "window":  "causal trailing 20 points; hop 10",
+                     "M0":  "per channel mean and AC RMS, 6 features",
+                     "A1":  "M0 plus channel first-difference mean and AC RMS from indices 3..19",
+                     "A2":  "M0 plus VAR(3) one-step residual mean and AC RMS from indices 3..19",
+                     "VAR_input":  "only three sensor channels; preceding 3 observations within current window",
+                     "variance_ddof":  0,
+                     "residual_support_points":  17
+                 },
+    "candidates":  [
+                       "B0",
+                       "B1",
+                       "B2",
+                       "A1",
+                       "A2"
+                   ],
+    "candidate_roles":  {
+                            "B0":  "historical two-sided RMS link",
+                            "B1":  "prespecified research reference, not deployment winner",
+                            "B2":  "same M0 features as B1, Isolation Forest",
+                            "A1":  "difference control",
+                            "A2":  "primary VAR residual candidate"
+                        },
+    "models":  {
+                   "B0":  {
+                              "feature":  "upper/lower vibration uncentered window RMS",
+                              "center":  "normal-train median",
+                              "scale":  "max(1.4826*MAD,1e-9)",
+                              "score":  "sqrt(mean(z^2))",
+                              "fit":  "all primary normal-train windows"
+                          },
+                   "distance":  {
+                                    "standardization":  "OOF detector-fit mean/std(ddof=0), scale=max(std,1e-8), retain constant dimensions",
+                                    "covariance":  "sample covariance ddof=1 after standardization",
+                                    "shrinkage_alpha":  0.1,
+                                    "covariance_formula":  "(1-alpha)*S + alpha*trace(S)/d*I + 1e-8*I",
+                                    "score":  "squared Mahalanobis around train feature mean using linear solve"
+                                },
+                   "B2":  {
+                              "estimator":  "sklearn.ensemble.IsolationForest",
+                              "n_estimators":  200,
+                              "max_samples":  "min(256,n_fit)",
+                              "max_features":  1,
+                              "bootstrap":  false,
+                              "contamination":  "auto",
+                              "random_state":  2026,
+                              "n_jobs":  1,
+                              "input":  "same standardized M0/common OOF rows as B1",
+                              "score":  "-score_samples",
+                              "native_predict_threshold":  false
+                          },
+                   "A2_forecaster":  {
+                                         "model":  "three-channel ridge VAR(3)",
+                                         "objective":  "mean_t(||y_t-b-A*x_t||^2)+0.01||A||^2",
+                                         "intercept_penalty":  false,
+                                         "lambda":  0.01,
+                                         "input_scaler":  "fit on each inner chronological train only",
+                                         "raw_target_rows_fit_once":  true,
+                                         "final_forecaster":  "refit on all primary normal train; detector stays fit on OOF features"
+                                     }
+               },
+    "oof":  {
+                "primary_train_blocks":  [
+                                             90,
+                                             90,
+                                             90,
+                                             89
+                                         ],
+                "folds":  [
+                              {
+                                  "fit":  "T1",
+                                  "predict":  "T2"
+                              },
+                              {
+                                  "fit":  "T1+T2",
+                                  "predict":  "T3"
+                              },
+                              {
+                                  "fit":  "T1+T2+T3",
+                                  "predict":  "T4"
+                              }
+                          ],
+                "detector_rows":  "common valid T2-T4 keys for B1/B2/A1/A2",
+                "equal_window_weight":  true,
+                "no_random_window_split":  true
+            },
+    "threshold":  {
+                      "primary_q":  0.99,
+                      "sensitivity_q":  [
+                                            0.95,
+                                            0.975
+                                        ],
+                      "quantile":  "nearest rank, sorted validation value at 1-based index ceil(q*n)",
+                      "alarm":  "score \u003e threshold",
+                      "P0":  "single exceedance",
+                      "P1":  "two consecutive valid window exceedances in same segment",
+                      "reset":  "segment boundary, invalid/missing score, nonconsecutive window",
+                      "no_test_tuning":  true,
+                      "normal_percentile_is_fault_probability":  false
+                  },
+    "selection":  {
+                      "research_reference":  "B1",
+                      "basis":  "prespecified; finite/nondegenerate score, coverage and threshold feasibility on normal validation",
+                      "validation_FPR_minimization_winner_rule":  false,
+                      "test_can_change_locked_reference":  false
+                  },
+    "metrics":  [
+                    "TP",
+                    "FP",
+                    "TN",
+                    "FN",
+                    "precision",
+                    "recall",
+                    "F1",
+                    "normal_window_FPR",
+                    "anomaly_window_capture",
+                    "segment_equal_weighted_error",
+                    "coverage",
+                    "computation_time",
+                    "AP_secondary",
+                    "ROC_AUC_secondary"
+                ],
+    "point_adjustment":  false,
+    "zero_denominator":  "NA",
+    "bootstrap":  {
+                      "enabled":  "optional diagnostic only",
+                      "iterations":  2000,
+                      "seed":  2026,
+                      "unit":  "paired segment resampling",
+                      "confirmatory":  false
+                  },
+    "sensitivity":  {
+                        "sensor_ablation":  "B1/A2; upper-only, lower-only, current-only, all channels",
+                        "precision":  "B1/A2; original-precision full pipeline refit",
+                        "stress":  "12 conditions; B1/A1/A2; normal test segments length \u003e=40; intervention index 20",
+                        "disabled":  [
+                                         "S0",
+                                         "S1",
+                                         "S2",
+                                         "AE",
+                                         "OCSVM",
+                                         "supervised RF/LightGBM",
+                                         "PINN",
+                                         "Z-P",
+                                         "P-P",
+                                         "F-P",
+                                         "ZeMA performance",
+                                         "FineBlanking wear model",
+                                         "CUSUM/long horizon",
+                                         "probability calibration"
+                                     ]
+                    },
+    "external":  {
+                     "dataset":  "Paderborn",
+                     "execution_intent":  "conditional, independent of KAMP result",
+                     "scope":  "P1 only; four fixed candidates; fit external normal groups; no KAMP weight transfer",
+                     "budget":  "one bounded run, four candidates, no hyperparameter grid",
+                     "status":  "HOLD",
+                     "gate_reason":  "document permitted-use purpose and disposition of one MAT parse failure before performance run",
+                     "license":  "CC BY-NC 4.0",
+                     "failure_record":  "KA08/N15_M01_F10_KA08_2.mat: TypeError: Expecting matrix here",
+                     "may_block_KAMP":  false
+                 },
+    "claims":  {
+                   "actual_fault_probability":  "not established",
+                   "fault_cause":  "not identified",
+                   "lead_time":  "not established",
+                   "field_generalization":  "not established",
+                   "prior_review_access":  "post-hoc development evaluation; not independent test"
+               },
+    "seed":  2026,
+    "environment_path":  "environment.json",
+    "input_sha256":  {
+                         "RULE.md":  "fbe7c8e1ffcba1bc52b6756c5a4ce4d0730b625ad93639f5973e9a7ee4f6090d",
+                         "docs/소성가공_이상조기탐지_실험계획.md":  "1bc548ff6339ec9cb4e6337aa2e04978a9d9df3e364e0631a6292c5ed9a0e8b8",
+                         "docs/phase_design.md":  "1025e62fcfe98cecad2fd8cf4dfe3aa88fb8d09a285abcacc2885b1e572d03b5",
+                         "phases/phase_k00.md":  "69fb28c4264da8af1a1b432565490dfad8c43019d696ddf5ab1de9775c76bce7",
+                         "phases/README.md":  "443e5f38b9dce26acfaba11eb95ef20225c19a6347f0a0835db47bc9669931a8",
+                         ".agents/AGENTS.md":  "2777cdf64dee0f49ab521e0d0721327ace0dc1c014ffd27d91e2ce201130a282",
+                         ".agents/context/domain.md":  "0d2224b4d354c19263e26206a41f1c1fba0d434782fc44aa8e2c1abf1545421b",
+                         ".agents/context/external-state-validation.md":  "f7fe3f679efd751503e0c5ef2a3493d6acee0d243899964c8137e04c14b9f9aa",
+                         "requirements-external.lock.txt":  "3aa3729ed792376f8c415560693150058f857cad306a349bab41338db8865b3b",
+                         "scripts/run_p03_e01_e04.mjs":  "9e220e7b866191b98beb7ca9ac134dd51f1c3345540ced34ccb8774522cc382f",
+                         "artifacts/extres-prep-20261006-ex00/phase_receipts/EX00.json":  "f678224c64f4b5d1cb8be202b88e7058e25823d0be27cb1dc264d82b00100024",
+                         "artifacts/extres-ex01-20261006-audit-v2/phase_receipts/EX01.json":  "fe2e377d744b7666493d10b7aab73e42d3a9ff19479978edb3dbd0fe4b33f780",
+                         "data/raw/press_data_normal.csv":  "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+                         "data/raw/outlier_data.csv":  "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e"
+                     }
+}

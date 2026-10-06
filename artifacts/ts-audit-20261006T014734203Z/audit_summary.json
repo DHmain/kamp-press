@@ -1,0 +1,151 @@
+{
+  "run_id": "ts-audit-20261006T014734203Z",
+  "audit_timestamp": "2026-10-06T01:47:34.203Z",
+  "files": [
+    {
+      "file": "press_data_normal.csv",
+      "bytes": 1211960,
+      "sha256": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+      "header": [
+        "",
+        "TimeStamp",
+        "AI0_Vibration",
+        "AI1_Vibration",
+        "AI2_Current",
+        "Equipment_state"
+      ],
+      "raw_rows": 20000,
+      "deduplicated_rows": 19999,
+      "states": {
+        "0": 20000
+      },
+      "missing": 0,
+      "parse_errors": 0,
+      "nonfinite": 0,
+      "shape_errors": 0,
+      "complete_duplicates": 1,
+      "raw_equal_timestamps": 1,
+      "time_reversals": 0,
+      "start": "2022-07-12 00:00:00.019",
+      "end": "2022-07-12 01:16:55.828",
+      "span_seconds": 4615.809,
+      "regular_intervals": 19400,
+      "segments": 599,
+      "boundaries": 598,
+      "gap_min_seconds": 1.545,
+      "gap_median_seconds": 4.22,
+      "gap_max_seconds": 16.643,
+      "segment_min_points": 1,
+      "segment_median_points": 37,
+      "segment_max_points": 50,
+      "within_segment_observed_seconds": 1940.000000000008,
+      "observed_span_ratio": 0.4202946872368436,
+      "segments_under20": 147,
+      "segments_at_least20": 452,
+      "segments_at_least50": 202,
+      "decimal_distributions": [
+        {
+          "2": 3,
+          "3": 22,
+          "4": 183,
+          "5": 1820,
+          "6": 17971,
+          "16": 1
+        },
+        {
+          "1": 1,
+          "2": 1,
+          "3": 16,
+          "4": 195,
+          "5": 1855,
+          "6": 17931,
+          "16": 1
+        },
+        {
+          "1": 2,
+          "2": 10,
+          "3": 114,
+          "4": 1042,
+          "5": 10213,
+          "6": 8618,
+          "14": 1
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "file": "outlier_data.csv",
+      "bytes": 38823,
+      "sha256": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+      "header": [
+        "",
+        "TimeStamp",
+        "AI0_Vibration",
+        "AI1_Vibration",
+        "AI2_Current",
+        "Equipment_state"
+      ],
+      "raw_rows": 600,
+      "deduplicated_rows": 600,
+      "states": {
+        "1": 600
+      },
+      "missing": 0,
+      "parse_errors": 0,
+      "nonfinite": 0,
+      "shape_errors": 0,
+      "complete_duplicates": 0,
+      "raw_equal_timestamps": 0,
+      "time_reversals": 0,
+      "start": "2022-07-17 10:51:07.943",
+      "end": "2022-07-17 10:53:53.540",
+      "span_seconds": 165.597,
+      "regular_intervals": 579,
+      "segments": 21,
+      "boundaries": 20,
+      "gap_min_seconds": 1.78,
+      "gap_median_seconds": 5.265,
+      "gap_max_seconds": 8.572,
+      "segment_min_points": 3,
+      "segment_median_points": 28,
+      "segment_max_points": 50,
+      "within_segment_observed_seconds": 57.89999999999999,
+      "observed_span_ratio": 0.349644015290132,
+      "segments_under20": 8,
+      "segments_at_least20": 13,
+      "segments_at_least50": 5,
+      "decimal_distributions": [
+        {
+          "5": 1,
+          "6": 7,
+          "7": 58,
+          "8": 264,
+          "9": 246,
+          "10": 23,
+          "11": 1
+        },
+        {
+          "6": 4,
+          "7": 34,
+          "8": 394,
+          "9": 151,
+          "10": 15,
+          "11": 2
+        },
+        {
+          "1": 2,
+          "2": 7,
+          "4": 23,
+          "5": 275,
+          "6": 207,
+          "7": 16,
+          "13": 1,
+          "14": 40,
+          "15": 20,
+          "16": 9
+        }
+      ],
+      "unchanged": true
+    }
+  ]
+}

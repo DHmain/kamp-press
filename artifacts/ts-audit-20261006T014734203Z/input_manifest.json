@@ -1,0 +1,30 @@
+[
+  {
+    "run_id": "ts-audit-20261006T014734203Z",
+    "file": "press_data_normal.csv",
+    "sha256": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+    "bytes": 1211960,
+    "raw_header": ",TimeStamp,AI0_Vibration,AI1_Vibration,AI2_Current,Equipment_state",
+    "row_count": 20000,
+    "state_values": {
+      "0": 20000
+    },
+    "timestamp_min": "2022-07-12 00:00:00.019",
+    "timestamp_max": "2022-07-12 01:16:55.828",
+    "audit_timestamp": "2026-10-06T01:47:34.203Z"
+  },
+  {
+    "run_id": "ts-audit-20261006T014734203Z",
+    "file": "outlier_data.csv",
+    "sha256": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "bytes": 38823,
+    "raw_header": ",TimeStamp,AI0_Vibration,AI1_Vibration,AI2_Current,Equipment_state",
+    "row_count": 600,
+    "state_values": {
+      "1": 600
+    },
+    "timestamp_min": "2022-07-17 10:51:07.943",
+    "timestamp_max": "2022-07-17 10:53:53.540",
+    "audit_timestamp": "2026-10-06T01:47:34.203Z"
+  }
+]

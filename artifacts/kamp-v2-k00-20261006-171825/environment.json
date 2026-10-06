@@ -1,0 +1,25 @@
+﻿{
+    "checked_at":  "2026-10-06T17:18:25.9446138+09:00",
+    "python":  "3.12.10",
+    "executable":  "C:\\Users\\SSAFY\\Desktop\\kamp-press\\.venv-external\\Scripts\\python.exe",
+    "platform":  "Microsoft Windows 10.0.26200 ",
+    "packages":  {
+                     "numpy":  "2.2.6",
+                     "scipy":  "1.15.3",
+                     "scikit_learn":  "1.6.1",
+                     "rarfile":  "4.2",
+                     "joblib":  "1.6.0",
+                     "threadpoolctl":  "3.7.0",
+                     "cloudpickle":  "3.1.2"
+                 },
+    "import_check":  "PASS; approved read-only import check",
+    "lock_file":  "requirements-external.lock.txt",
+    "lock_sha256":  "3aa3729ed792376f8c415560693150058f857cad306a349bab41338db8865b3b",
+    "imported_versions_confirm_lock":  true,
+    "prior_EX00_environment":  "artifacts/extres-prep-20261006-ex00/environment.json",
+    "model_training_executed":  false,
+    "limitations":  [
+                        "Python executable required approved host execution due sandbox access",
+                        "existing P/EX scripts do not implement v2"
+                    ]
+}

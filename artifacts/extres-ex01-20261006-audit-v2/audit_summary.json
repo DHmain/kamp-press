@@ -1,0 +1,193 @@
+{
+  "normal": {
+    "raw_rows": 20000,
+    "deduplicated_rows": 19999,
+    "duplicates_removed": 1,
+    "segments": 599,
+    "reversals": 0,
+    "interval_breaks": 598,
+    "label_counts": {
+      "0": 20000
+    },
+    "decimal_places": {
+      "AI0_Vibration": {
+        "6": 17971,
+        "5": 1820,
+        "4": 183,
+        "3": 22,
+        "2": 3,
+        "16": 1
+      },
+      "AI1_Vibration": {
+        "6": 17931,
+        "5": 1855,
+        "4": 195,
+        "3": 16,
+        "2": 1,
+        "16": 1,
+        "1": 1
+      },
+      "AI2_Current": {
+        "5": 10213,
+        "6": 8618,
+        "4": 1042,
+        "3": 114,
+        "2": 10,
+        "1": 2,
+        "14": 1
+      }
+    },
+    "raw_header": ",TimeStamp,AI0_Vibration,AI1_Vibration,AI2_Current,Equipment_state",
+    "columns": [
+      "",
+      "TimeStamp",
+      "AI0_Vibration",
+      "AI1_Vibration",
+      "AI2_Current",
+      "Equipment_state"
+    ],
+    "rounding_6_max_abs": {
+      "AI0_Vibration": 1.0061396160665481e-16,
+      "AI1_Vibration": 1.1102230246251565e-16,
+      "AI2_Current": 1.4210854715202004e-14
+    }
+  },
+  "anomaly": {
+    "raw_rows": 600,
+    "deduplicated_rows": 600,
+    "duplicates_removed": 0,
+    "segments": 21,
+    "reversals": 0,
+    "interval_breaks": 20,
+    "label_counts": {
+      "1": 600
+    },
+    "decimal_places": {
+      "AI0_Vibration": {
+        "8": 264,
+        "7": 58,
+        "10": 23,
+        "9": 246,
+        "6": 7,
+        "11": 1,
+        "5": 1
+      },
+      "AI1_Vibration": {
+        "8": 394,
+        "9": 151,
+        "7": 34,
+        "10": 15,
+        "6": 4,
+        "11": 2
+      },
+      "AI2_Current": {
+        "6": 207,
+        "15": 20,
+        "5": 275,
+        "7": 16,
+        "4": 23,
+        "16": 9,
+        "14": 40,
+        "2": 7,
+        "1": 2,
+        "13": 1
+      }
+    },
+    "raw_header": ",TimeStamp,AI0_Vibration,AI1_Vibration,AI2_Current,Equipment_state",
+    "columns": [
+      "",
+      "TimeStamp",
+      "AI0_Vibration",
+      "AI1_Vibration",
+      "AI2_Current",
+      "Equipment_state"
+    ],
+    "rounding_6_max_abs": {
+      "AI0_Vibration": 5.00000000069889e-07,
+      "AI1_Vibration": 5.000000000005e-07,
+      "AI2_Current": 2.9999999995311555e-07
+    }
+  },
+  "Paderborn": {
+    "records": 2560,
+    "invalid_records": 1,
+    "cross_group_duplicate_waveforms": 0,
+    "within_group_duplicate_waveforms": 3,
+    "min_samples": 249940,
+    "max_samples": 299038,
+    "conditions": [
+      "N09_M07_F10",
+      "N15_M01_F10",
+      "N15_M07_F04",
+      "N15_M07_F10"
+    ]
+  },
+  "ZeMA": {
+    "sensors": {
+      "EPS1": {
+        "rows": 2205,
+        "samples_per_cycle": 6000,
+        "nonfinite": 0,
+        "min": 2097.8,
+        "max": 2995.2
+      },
+      "VS1": {
+        "rows": 2205,
+        "samples_per_cycle": 60,
+        "nonfinite": 0,
+        "min": 0.483,
+        "max": 2.546
+      }
+    },
+    "cycles": 2205,
+    "stable_normal": 489,
+    "duplicate_cycles": 0,
+    "cross_group_duplicates": 0,
+    "session": "unverified",
+    "scope": "pump_reference_normal_not_all_components_healthy",
+    "expanded_sensors": "SKIP_not_in_EX00_whitelist"
+  },
+  "FineBlanking": {
+    "series": {
+      "E1_punch_force.json": {
+        "strokes": 10500,
+        "points_per_stroke": 3322,
+        "index_first": 0,
+        "index_last": 10499,
+        "index_monotonic": true,
+        "matrix_scan": "not_run_disabled_track"
+      },
+      "E2_punch_force.json": {
+        "strokes": 10500,
+        "points_per_stroke": 3203,
+        "index_first": 0,
+        "index_last": 10499,
+        "index_monotonic": true,
+        "matrix_scan": "not_run_disabled_track"
+      },
+      "E3_punch_force.json": {
+        "strokes": 10500,
+        "points_per_stroke": 2058,
+        "index_first": 0,
+        "index_last": 10499,
+        "index_monotonic": true,
+        "matrix_scan": "not_run_disabled_track"
+      },
+      "E4_punch_force.json": {
+        "strokes": 10500,
+        "points_per_stroke": 3340,
+        "index_first": 0,
+        "index_last": 10499,
+        "index_monotonic": true,
+        "matrix_scan": "not_run_disabled_track"
+      }
+    },
+    "status": "SKIP",
+    "reason": "EX00 modelling disabled; metadata/index only",
+    "limitations": [
+      "E1 lubrication error cannot map literature indices without provenance",
+      "E3 omitted strokes cannot identify missing gap from relabelled index",
+      "unit/rate/stage mapping unconfirmed"
+    ]
+  }
+}

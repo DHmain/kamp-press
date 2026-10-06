@@ -1,0 +1,33 @@
+[
+  {
+    "waveform_sha256": "5d3f439c1d793ca8eadd98aa42eba858289a2a7d633176fd7549ca296fe41ef3",
+    "groups": [
+      "KA04"
+    ],
+    "members": [
+      "KA04/N15_M07_F04_KA04_19.mat",
+      "KA04/N15_M07_F04_KA04_5.mat"
+    ]
+  },
+  {
+    "waveform_sha256": "29ba5b94836d7ee8d8413056b095564b34da5aa1c48876f758a0c785227695a8",
+    "groups": [
+      "KA04"
+    ],
+    "members": [
+      "KA04/N15_M07_F04_KA04_6.mat",
+      "KA04/N15_M07_F04_KA04_15.mat",
+      "KA04/N15_M07_F04_KA04_20.mat"
+    ]
+  },
+  {
+    "waveform_sha256": "901126281f0079e062d6e5b30eba2596d909b04ce96529ed2fbe51fe24287407",
+    "groups": [
+      "KA04"
+    ],
+    "members": [
+      "KA04/N09_M07_F10_KA04_17.mat",
+      "KA04/N09_M07_F10_KA04_18.mat"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "protocol_id": "kamp-residual-v2",
+  "phase": "K01",
+  "status": "PASS",
+  "run_id": "kamp-v2-k01-20261006-173900",
+  "artifact_root": "C:\\Users\\SSAFY\\Desktop\\kamp-press\\artifacts\\kamp-v2-k01-20261006-173900",
+  "created_at": "2026-10-06T17:35:33+09:00",
+  "parent_receipt_sha256": "c710d49ac6fde7c0dfd5652128f29b9539e0410f624ceda3a3800ecc78515018",
+  "parent_run_id": "kamp-v2-k00-20261006-171825",
+  "inputs_sha256": {
+    "K00_receipt": "c710d49ac6fde7c0dfd5652128f29b9539e0410f624ceda3a3800ecc78515018",
+    "EX01_receipt": "fe2e377d744b7666493d10b7aab73e42d3a9ff19479978edb3dbd0fe4b33f780",
+    "EX01_input_manifest": "c695f816630c9bc323d6d1874f97de6657c3345a16df3feb4264e25ee52f6ac9",
+    "EX01_audit_summary": "1034aa4da1f8a9e5d9f1e1258af26287190caecc0120180b36aa90f043e37101",
+    "EX01_segment_manifest": "51b7f6fa79e3b952cb0a72ed9bf0279e25623e4d996c7f69a7f92e9f6fe71d6c",
+    "EX01_split_manifest": "52f9365d3cc253be3f8ee2e92486fb567a7d5e6f965235cb9b4b079bd244b5de",
+    "data/raw/press_data_normal.csv": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+    "data/raw/outlier_data.csv": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e"
+  },
+  "code_snapshot_sha256": {
+    "scripts/run_kamp_v2_k01.py": "de3e652efb77907b059511fe5fef2327850d86449684ad15d9415fd6a17cbfd3",
+    "phases/phase_k01.md": "5cef705ad4b9beb697c9194025b31c130c39361a6731349ccb0812b1b7ea68ee",
+    "docs/phase_design.md": "8fcff8c90bb4811ecae8abcc18390301666f2703e79a74fea8ed74a5dcf8f82c",
+    "RULE.md": "fbe7c8e1ffcba1bc52b6756c5a4ce4d0730b625ad93639f5973e9a7ee4f6090d"
+  },
+  "outputs_sha256": {
+    "input_manifest.json": "dacefe61db7173075476b03bc97a249790a1d1772ecd7c87e8aceaecbfd73b9a",
+    "segment_manifest.csv": "9f066a694a8fb22b4d15524c2326591e34def5cf6e774cfbcccb5569ae174b2d",
+    "split_manifest.csv": "e7644d32281fd23c28cfdc05ee61655dee20730aaf29155a08b9cc08ea652d77",
+    "rolling_origin_manifest.csv": "4721db26910f14fa3de9f25d789ec4fc80b2095e93b369bc4ec6ac1ae066365b",
+    "oof_block_manifest.csv": "df4a25097651b3fc1f3c84f71311068e94e12f8bf1451fedfc711e266ecc02ec",
+    "reuse_verification.json": "7a9c3def0681ca27a8a09964f84afb4171592a7e13bea11ec49c5e5ad2794653",
+    "audit_report.md": "6ff746c0414e621c1717369de0527efa33f658bbcdbb0ed3d4e2b64f646b0476"
+  },
+  "command": ".venv-external/Scripts/python.exe scripts/run_kamp_v2_k01.py --k00-run-id kamp-v2-k00-20261006-171825 --run-id kamp-v2-k01-20261006-173900",
+  "checks": {
+    "K00_receipt_PASS": true,
+    "K00_output_hashes_verified": true,
+    "EX01_relevant_output_hashes_verified": true,
+    "raw_hashes_match_EX01": true,
+    "raw_hashes_unchanged_during_K01": true,
+    "normal_rows_20000": true,
+    "anomaly_rows_600": true,
+    "normal_duplicate_removed_once": true,
+    "anomaly_duplicates_zero": true,
+    "normal_segments_599": true,
+    "anomaly_segments_21": true,
+    "segment_lineage_matches_EX01": true,
+    "normal_split_359_120_120": true,
+    "anomaly_test_only": true,
+    "segment_split_overlap_zero": true,
+    "source_row_duplicate_assignments_zero": true,
+    "time_reversals_zero": true,
+    "timestamp_gap_rule": "abs(delta_seconds - 0.1) >= 1e-8 starts a new segment"
+  },
+  "model_training_executed": false,
+  "features_generated": false,
+  "thresholds_computed": false,
+  "anomaly_label_use": "audit and fixed test split verification only",
+  "failures": [],
+  "next": "K02 eligible after review of K01 manifests"
+}

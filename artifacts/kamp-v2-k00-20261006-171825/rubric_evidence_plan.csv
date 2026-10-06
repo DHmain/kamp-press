@@ -1,0 +1,7 @@
+﻿"rubric","points","evidence","phase","status"
+"data_understanding","15","K01 input/segment/split audit; variable meaning and limitations","K01/K07","PLANNED"
+"model_development","40","five candidates; common windows; confusion/F1/FPR and locked comparison","K02-K05/K07","PLANNED"
+"influence_and_error","15","sensor ablation; condition FP/FN and stress diagnostics","K03/K06/K07","PLANNED"
+"field_use","10","operator-reviewed alarm and inspection priority; no unsupported cause/probability","K07","PLANNED"
+"creativity","10","residual-vs-difference and method contrast; actual probability calibration unmet","K03-K07","PLANNED_WITH_LIMITATION"
+"reproducibility","10","hash-linked receipts; same-environment replay","K00-K07","PLANNED"

@@ -1,0 +1,184 @@
+{
+  "protocol_id": "extres-v1-preparation-20261006",
+  "seed": 2026,
+  "phase": "EX00",
+  "post_hoc": false,
+  "prior_eda_access": true,
+  "scope": "method_replication_not_KAMP_weight_transfer",
+  "training": "normal_train_only",
+  "selection": {
+    "metric": "normal_validation_group_FPR",
+    "algorithm": "anchor_tie_sets_then_dimension_then_model_id",
+    "tie_pp": 0.1,
+    "anchor": "global_minimum_at_each_stage_not_pairwise_chaining",
+    "stages": [
+      "worst_group_FPR",
+      "mean_group_FPR",
+      "feature_dimension",
+      "model_id"
+    ]
+  },
+  "labels": "audit_split_and_post_prediction_evaluation_only",
+  "kamp_columns": [
+    "AI0_Vibration",
+    "AI1_Vibration",
+    "AI2_Current"
+  ],
+  "paderborn_columns": [
+    "phase_current_1",
+    "phase_current_2",
+    "vibration_1"
+  ],
+  "zema_columns": [
+    "EPS1",
+    "VS1"
+  ],
+  "metadata_forbidden_as_input": [
+    "label",
+    "file",
+    "row",
+    "group",
+    "time_position",
+    "state"
+  ],
+  "kamp_split": {
+    "normal_segments": [
+      359,
+      120,
+      120
+    ],
+    "anomaly": "test_only"
+  },
+  "external_split": "group_split_after_EX01_audit_not_random_windows",
+  "threshold": {
+    "q": 0.99,
+    "sensitivity_q": [
+      0.95,
+      0.975
+    ],
+    "alarm": "score > threshold",
+    "weight": "equal_group_then_equal_score_within_group",
+    "quantile": "first_value_with_weighted_cdf_at_least_q"
+  },
+  "legacy_kamp": "original_window_quantile_baseline_separate_no_automatic_override",
+  "rule_scope": "original_KAMP_plan_preserved; user_external_protocol_separate",
+  "robust_score": {
+    "formula": "max_j(abs((f_j-weighted_median_j)/scale_j))",
+    "scale": "1.4826*weighted_median(abs(f_j-median_j))",
+    "zero_scale": "floor 1e-8 in feature standardized coordinates",
+    "features": "M0 features",
+    "fit": "normal_train"
+  },
+  "distance": {
+    "standardization": "group_weighted_train_mean_std_floor_1e-8",
+    "covariance": "(1-alpha)*weighted_cov+alpha*trace(cov)/d*I",
+    "alpha_grid": [
+      0.01,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "alpha_selection": "normal_train_group_OOF_mean_gaussian_nll; ties smaller alpha",
+    "jitter": 1e-08,
+    "score": "squared_mahalanobis_using_linear_solve"
+  },
+  "ridge": {
+    "lag": 3,
+    "lambda": 0.01,
+    "intercept_penalty": false
+  },
+  "windows": {
+    "kamp": {
+      "length": 20,
+      "hop": 10,
+      "reset": "each_window",
+      "warmup": 3
+    },
+    "external": {
+      "residual_length": 10,
+      "hop": 1,
+      "warmup": 3,
+      "first_end_index": 12,
+      "M0_raw_length": 13,
+      "reset": "each_record"
+    }
+  },
+  "state": {
+    "A": "I",
+    "C": "I",
+    "Q": "positive_diagonal",
+    "R": "positive_diagonal",
+    "m0": 0,
+    "P0": "I",
+    "starts": [
+      {
+        "Q": 0.01,
+        "R": 1.0
+      },
+      {
+        "Q": 0.1,
+        "R": 1.0
+      },
+      {
+        "Q": 1.0,
+        "R": 1.0
+      }
+    ],
+    "variance_bounds": [
+      1e-08,
+      100
+    ],
+    "max_iterations": 200,
+    "relative_tolerance": 1e-06,
+    "fit": "normal_train_equal_group_mean_negative_log_likelihood",
+    "online_parameter_adaptation": false,
+    "detection": "prior_innovation",
+    "covariance_update": "Joseph",
+    "symmetry_atol": 1e-10,
+    "failure": "invalid_and_report_no_test_time_parameter_repair"
+  },
+  "common_coverage_min": 0.98,
+  "bootstrap": {
+    "iterations": 2000,
+    "seed": 2026,
+    "unit": "group"
+  },
+  "zema_balance": {
+    "seed": 2026,
+    "groups": 48,
+    "folds": 6,
+    "groups_per_fold": 8,
+    "algorithm": "100000 fixed capacity pair-swap proposals; accept strict loss decrease",
+    "loss": "sum_squared_level_counts_minus_global_level_count_over_6",
+    "inputs": "profile labels only; lexicographic group list; NumPy PCG64",
+    "ties": "keep_current_assignment",
+    "support_check": "all_levels_each_fold"
+  },
+  "enabled_sensitivity": [
+    "q",
+    "two_consecutive_alarms",
+    "sensor_ablation",
+    "gain_offset_stress"
+  ],
+  "disabled_sensitivity": [
+    "S1",
+    "S2",
+    "Z-P",
+    "P-P",
+    "F-P",
+    "lag_grid",
+    "ridge_grid",
+    "aggregation_grid"
+  ],
+  "disabled_reason": "bounded_first_execution; physics_metadata_not_yet_confirmed",
+  "fine_blanking": "optional_descriptive_audit_only_in_first_execution",
+  "missing_bearing_policy": "EX01 HOLD until inventory reconciled; subset requires new protocol revision",
+  "actual_fault_probability": "not_identified; normal_percentile_not_probability",
+  "readiness_not_training": true,
+  "selection_scope": "normal_validation_only",
+  "candidate_count": 10,
+  "primary_contrast": [
+    "M4",
+    "M0"
+  ]
+}

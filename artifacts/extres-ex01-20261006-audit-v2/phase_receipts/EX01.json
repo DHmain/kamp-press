@@ -1,0 +1,42 @@
+{
+  "phase": "EX01",
+  "status": "HOLD",
+  "run_id": "extres-ex01-20261006-audit-v2",
+  "parent_receipt_sha256": "f678224c64f4b5d1cb8be202b88e7058e25823d0be27cb1dc264d82b00100024",
+  "parent_run_id": "extres-prep-20261006-ex00",
+  "outputs": {
+    "audit_report.md": "0c3f1880c89ad59d671bbd4bbd882b9d81e30e1d13eb44b0785c6c583dd89490",
+    "audit_summary.json": "1034aa4da1f8a9e5d9f1e1258af26287190caecc0120180b36aa90f043e37101",
+    "input_manifest.json": "c695f816630c9bc323d6d1874f97de6657c3345a16df3feb4264e25ee52f6ac9",
+    "issues.json": "cfa2fe99979340ed57f1260d310eb4a4598c9f7df4aa1fb58b41ed68cdc8b168",
+    "kamp_anomaly_deduplicated.csv": "1e77df5cce7e95dd4fbe44b0c40240eff03f730d4b4dcdf070852a81cddebbea",
+    "kamp_normal_deduplicated.csv": "ac810731e79a2f492d821e038ce2c8669fecb54b72796d3d5a559eddae8ae3e2",
+    "label_access_contract.json": "8abc1d37be821cc0149f720bdfe41729b3333cc15d46bd299b1acfaa243703dc",
+    "paderborn_duplicate_waveforms.json": "336a6b64a05e7ef668285a86db5a701cade3f3ab500247ee0aa438491ca913cb",
+    "paderborn_record_audit.csv": "9d9dab6010cef36de724560f507cbe56f028bfff48285d4de6a465192159681d",
+    "segment_manifest.csv": "51b7f6fa79e3b952cb0a72ed9bf0279e25623e4d996c7f69a7f92e9f6fe71d6c",
+    "sensor_physics_manifest.csv": "ce00045657424b1aaaa4607b1935eefabb04944e85e982a7e1ab33968b25f196",
+    "split_manifest.csv": "52f9365d3cc253be3f8ee2e92486fb567a7d5e6f965235cb9b4b079bd244b5de",
+    "wear_anchors_evaluation_only.json": "2c132d40a9a1ddac4f074a9de7979a1a7cff70da927e6c7e8b0fe2d1a2def91c",
+    "zema_duplicate_cycles.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  "created_utc": "2026-10-06T07:26:12.694392+00:00",
+  "seed": 2026,
+  "failures": [
+    {
+      "dataset": "Paderborn",
+      "record": "KA08/N15_M01_F10_KA08_2.mat",
+      "reason": "MAT_parse:TypeError:Expecting matrix here",
+      "severity": "HOLD"
+    }
+  ],
+  "code_sha256": "9b695e934c4ccade24508165643fbae5639f4e39950eb4f7cdfc58e9076b1406",
+  "model_training_executed": false,
+  "tracks": {
+    "KAMP": "PASS",
+    "Paderborn": "HOLD",
+    "ZeMA": "PASS_EMPIRICAL_SESSION_LIMITED",
+    "FineBlanking": "SKIP"
+  },
+  "next": "EX02 HOLD pending audit issues"
+}

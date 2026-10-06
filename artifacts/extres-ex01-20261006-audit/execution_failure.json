@@ -1,0 +1,13 @@
+{
+  "phase": "EX01",
+  "run_id": "extres-ex01-20261006-audit",
+  "status": "FAIL_EXECUTION_INTERRUPTED",
+  "parent_run_id": "extres-prep-20261006-ex00",
+  "stage": "Paderborn MAT parsing",
+  "record": "KA08/N15_M01_F10_KA08_2.mat",
+  "error": "TypeError: Expecting matrix here",
+  "raw_modified": false,
+  "models_trained": false,
+  "replacement_run": "extres-ex01-20261006-audit-v2",
+  "note": "Incomplete artifacts retained. No EX01 PASS receipt issued. Failure does not prove raw corruption; parser/data compatibility remains unresolved."
+}

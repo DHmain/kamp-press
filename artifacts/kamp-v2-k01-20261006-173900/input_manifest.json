@@ -1,0 +1,79 @@
+{
+  "run_id": "kamp-v2-k01-20261006-173900",
+  "protocol_id": "kamp-residual-v2",
+  "audit_timestamp": "2026-10-06T17:35:33+09:00",
+  "sources": [
+    {
+      "dataset": "KAMP",
+      "path": "data/raw/press_data_normal.csv",
+      "sha256_before": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+      "sha256_after": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+      "bytes": 1211960,
+      "row_count": 20000,
+      "deduplicated_rows": 19999,
+      "duplicates_removed": 1,
+      "label_distribution": {
+        "0": 20000
+      },
+      "timestamp_min": "2022-07-12 00:00:00.019",
+      "timestamp_max": "2022-07-12 01:16:55.828",
+      "raw_header": ",TimeStamp,AI0_Vibration,AI1_Vibration,AI2_Current,Equipment_state",
+      "parsed_columns": [
+        "",
+        "TimeStamp",
+        "AI0_Vibration",
+        "AI1_Vibration",
+        "AI2_Current",
+        "Equipment_state"
+      ],
+      "reversals": 0,
+      "interval_gap_segments": 598
+    },
+    {
+      "dataset": "KAMP",
+      "path": "data/raw/outlier_data.csv",
+      "sha256_before": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+      "sha256_after": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+      "bytes": 38823,
+      "row_count": 600,
+      "deduplicated_rows": 600,
+      "duplicates_removed": 0,
+      "label_distribution": {
+        "1": 600
+      },
+      "timestamp_min": "2022-07-17 10:51:07.943",
+      "timestamp_max": "2022-07-17 10:53:53.540",
+      "raw_header": ",TimeStamp,AI0_Vibration,AI1_Vibration,AI2_Current,Equipment_state",
+      "parsed_columns": [
+        "",
+        "TimeStamp",
+        "AI0_Vibration",
+        "AI1_Vibration",
+        "AI2_Current",
+        "Equipment_state"
+      ],
+      "reversals": 0,
+      "interval_gap_segments": 20
+    }
+  ],
+  "allowed_model_columns": [
+    "AI0_Vibration",
+    "AI1_Vibration",
+    "AI2_Current"
+  ],
+  "timestamp_role": [
+    "ordering",
+    "segment boundary",
+    "window end"
+  ],
+  "forbidden_model_columns": [
+    "Equipment_state",
+    "blank-header row number",
+    "file/path",
+    "source row",
+    "segment ID",
+    "time position",
+    "precision residual"
+  ],
+  "originals_read_only": true
+}

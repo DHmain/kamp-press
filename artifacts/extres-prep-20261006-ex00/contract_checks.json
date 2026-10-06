@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": [
+    "weighted_quantile",
+    "group_repetition_invariance",
+    "order_independent_selection",
+    "scalar_prior_NIS_and_Joseph",
+    "EX00_output_hashes",
+    "scope_and_windows"
+  ],
+  "scope": "contract_primitives_not_full_model_causality_or_E00"
+}

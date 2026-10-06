@@ -1,0 +1,18 @@
+{
+  "EX00": "PASS",
+  "EX01_start": "READY",
+  "EX01_completion": "NOT_STARTED",
+  "EX02_to_EX07_start": "HOLD_PREDECESSOR_NOT_COMPLETE",
+  "model_training_ready": false,
+  "model_training_executed": false,
+  "checked": [
+    "EX00_hashes",
+    "source_hashes",
+    "contract_checks",
+    "32_archive_reconciliation",
+    "2560_record_inventory",
+    "group_split_disjointness",
+    "normal_only_train_validation"
+  ],
+  "parent_receipt_sha256": "f678224c64f4b5d1cb8be202b88e7058e25823d0be27cb1dc264d82b00100024"
+}

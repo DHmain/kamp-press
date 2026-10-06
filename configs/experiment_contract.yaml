@@ -1,0 +1,74 @@
+experiment:
+  id: press-hydraulic-pump-anomaly-detection
+  phase_order: [P00, P01, P02, P03, P04, P05]
+  post_hoc_field: post_hoc
+
+inputs:
+  raw_files:
+    - data/raw/press_data_normal.csv
+    - data/raw/outlier_data.csv
+  prediction_columns: [AI0_Vibration, AI1_Vibration, AI2_Current]
+  timestamp_column: TimeStamp
+  label_column: Equipment_state
+  forbidden_prediction_inputs:
+    - Equipment_state
+    - source_file
+    - source_csv_line
+    - state_name
+    - segment_id
+    - elapsed_seconds
+    - delta_seconds
+    - position_quartile
+    - raw_row_number
+    - csv_row_number
+
+preprocessing:
+  decimal_places: 6
+  nominal_interval_seconds: 0.1
+  interval_tolerance_seconds: 1.0e-8
+  deduplication_key: [TimeStamp, AI0_Vibration, AI1_Vibration, AI2_Current, Equipment_state]
+  preserve_source_order: true
+  prohibit_gap_interpolation: true
+  prohibit_cross_segment_operations: true
+  prohibit_short_segment_zero_padding: true
+
+splits:
+  normal_time_ordered_segments:
+    train: 359
+    validation: 120
+    evaluation: 120
+  anomaly_split: evaluation
+  rolling_origin_blocks: 5
+
+windows:
+  sampling_rate_hz: 10
+  primary_length: 20
+  primary_hop: 10
+  causal: true
+  nfft: 20
+  detrend: window_mean
+  window_function: periodic_hann
+  zero_padding: false
+
+selection:
+  fit_on: normal_train_only
+  threshold_on: normal_validation_only
+  evaluation_label_use: reporting_only
+
+required_results:
+  - split_manifest.csv
+  - window_manifest.csv
+  - experiment_results.csv
+  - window_predictions.csv
+  - alarm_episodes.csv
+  - failure_condition_table.csv
+  - sensor_feature_ablation.csv
+  - robustness_results.csv
+
+hypotheses:
+  H1: 상부 진폭이 가장 강한 기본 신호인지 검증
+  H2: 저주파 집중이 진폭과 독립 정보를 주는지 검증
+  H3: 시간 패턴과 상하부 관계가 저진폭 미탐을 줄이는지 검증
+  H4: 전류가 운전상태 보조 신호로 유용한지 검증
+  H5: 정상 운전변화가 오경보를 만드는지 검증
+  H6: 수집·가공 출처 차이에 대한 민감도를 검증

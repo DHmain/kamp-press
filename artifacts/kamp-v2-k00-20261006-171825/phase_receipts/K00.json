@@ -1,0 +1,64 @@
+﻿{
+    "protocol_id":  "kamp-residual-v2",
+    "phase":  "K00",
+    "status":  "PASS",
+    "optional_external_track_status":  "HOLD",
+    "run_id":  "kamp-v2-k00-20261006-171825",
+    "artifact_root":  "C:\\Users\\SSAFY\\Desktop\\kamp-press\\artifacts\\kamp-v2-k00-20261006-171825",
+    "created_at":  "2026-10-06T17:18:48.6556906+09:00",
+    "parent_receipt_sha256":  null,
+    "inputs_sha256":  {
+                          "RULE.md":  "fbe7c8e1ffcba1bc52b6756c5a4ce4d0730b625ad93639f5973e9a7ee4f6090d",
+                          "docs/소성가공_이상조기탐지_실험계획.md":  "1bc548ff6339ec9cb4e6337aa2e04978a9d9df3e364e0631a6292c5ed9a0e8b8",
+                          "docs/phase_design.md":  "1025e62fcfe98cecad2fd8cf4dfe3aa88fb8d09a285abcacc2885b1e572d03b5",
+                          "phases/phase_k00.md":  "69fb28c4264da8af1a1b432565490dfad8c43019d696ddf5ab1de9775c76bce7",
+                          "phases/README.md":  "443e5f38b9dce26acfaba11eb95ef20225c19a6347f0a0835db47bc9669931a8",
+                          ".agents/AGENTS.md":  "2777cdf64dee0f49ab521e0d0721327ace0dc1c014ffd27d91e2ce201130a282",
+                          ".agents/context/domain.md":  "0d2224b4d354c19263e26206a41f1c1fba0d434782fc44aa8e2c1abf1545421b",
+                          ".agents/context/external-state-validation.md":  "f7fe3f679efd751503e0c5ef2a3493d6acee0d243899964c8137e04c14b9f9aa",
+                          "requirements-external.lock.txt":  "3aa3729ed792376f8c415560693150058f857cad306a349bab41338db8865b3b",
+                          "scripts/run_p03_e01_e04.mjs":  "9e220e7b866191b98beb7ca9ac134dd51f1c3345540ced34ccb8774522cc382f",
+                          "artifacts/extres-prep-20261006-ex00/phase_receipts/EX00.json":  "f678224c64f4b5d1cb8be202b88e7058e25823d0be27cb1dc264d82b00100024",
+                          "artifacts/extres-ex01-20261006-audit-v2/phase_receipts/EX01.json":  "fe2e377d744b7666493d10b7aab73e42d3a9ff19479978edb3dbd0fe4b33f780",
+                          "data/raw/press_data_normal.csv":  "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+                          "data/raw/outlier_data.csv":  "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e"
+                      },
+    "code_snapshot_sha256":  {
+                                 "RULE.md":  "fbe7c8e1ffcba1bc52b6756c5a4ce4d0730b625ad93639f5973e9a7ee4f6090d",
+                                 "docs/소성가공_이상조기탐지_실험계획.md":  "1bc548ff6339ec9cb4e6337aa2e04978a9d9df3e364e0631a6292c5ed9a0e8b8",
+                                 "docs/phase_design.md":  "1025e62fcfe98cecad2fd8cf4dfe3aa88fb8d09a285abcacc2885b1e572d03b5",
+                                 "phases/phase_k00.md":  "69fb28c4264da8af1a1b432565490dfad8c43019d696ddf5ab1de9775c76bce7",
+                                 "scripts/run_p03_e01_e04.mjs":  "9e220e7b866191b98beb7ca9ac134dd51f1c3345540ced34ccb8774522cc382f"
+                             },
+    "code_sha256":  "987f940f91096c1de33a7c6a449726016d338c93b02b8c507ed360f0743f4ff4",
+    "outputs_sha256":  {
+                           "protocol_v2.json":  "03744da128d8f0db1190c8a83a728111757b9d8bf47ee6ee83727d76d113f664",
+                           "candidate_registry.csv":  "54a8a2eddb85553821c7c50158a7b9edd3219f090875b1b25dd4af578dadc849",
+                           "change_log.md":  "73197eb29c4604684c28878bd76ee7f8e318e97853f18b2b5b7b2491a6032fb6",
+                           "reuse_plan.json":  "c1b38b64350999b0b65ed90d2654aa14ad5652d6e1b56794ec74631a3c8b55fb",
+                           "environment.json":  "16a8282b249eea20409c67f63513d8ddbca4608ae162576559d6685a09f9ef2e",
+                           "rubric_evidence_plan.csv":  "142993f89686de1b21f94bb96de9784cbc6987f641b90cbd16d8ca2ddd17aba3"
+                       },
+    "environment":  "PASS",
+    "contract":  "PASS",
+    "prior_access":  {
+                         "prior_eda_access":  true,
+                         "prior_evaluation_access":  true,
+                         "post_hoc":  true
+                     },
+    "external_gate":  {
+                          "Paderborn":  "HOLD",
+                          "reason":  "permitted-use purpose and parser-failed MAT disposition required before performance run"
+                      },
+    "model_training_executed":  false,
+    "score_computation_executed":  false,
+    "failures":  [
+                     "Initial artifact finalization command stopped at unsupported .NET Convert.ToHexString; receipt finalized with BitConverter SHA-256. No model execution occurred."
+                 ],
+    "limitations":  [
+                        "KAMP source/split lineage gets full verification in K01",
+                        "Paderborn purpose/parse gate isolated HOLD",
+                        "no v2 training or evaluation"
+                    ],
+    "next":  "K01 eligible for KAMP-only audit reuse; optional Paderborn remains gated"
+}

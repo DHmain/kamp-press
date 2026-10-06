@@ -1,0 +1,67 @@
+{
+  "run_id": "kamp-v2-k01-20261006-173900",
+  "protocol_id": "kamp-residual-v2",
+  "status": "PASS",
+  "verified_at": "2026-10-06T17:35:33+09:00",
+  "k00_run_id": "kamp-v2-k00-20261006-171825",
+  "ex01_run_id": "extres-ex01-20261006-audit-v2",
+  "ex01_global_status": "HOLD",
+  "ex01_kamp_track_status": "PASS",
+  "ex01_paderborn_track_status": "HOLD",
+  "checks": {
+    "K00_receipt_PASS": true,
+    "K00_output_hashes_verified": true,
+    "EX01_relevant_output_hashes_verified": true,
+    "raw_hashes_match_EX01": true,
+    "raw_hashes_unchanged_during_K01": true,
+    "normal_rows_20000": true,
+    "anomaly_rows_600": true,
+    "normal_duplicate_removed_once": true,
+    "anomaly_duplicates_zero": true,
+    "normal_segments_599": true,
+    "anomaly_segments_21": true,
+    "segment_lineage_matches_EX01": true,
+    "normal_split_359_120_120": true,
+    "anomaly_test_only": true,
+    "segment_split_overlap_zero": true,
+    "source_row_duplicate_assignments_zero": true,
+    "time_reversals_zero": true,
+    "timestamp_gap_rule": "abs(delta_seconds - 0.1) >= 1e-8 starts a new segment"
+  },
+  "normal_split_counts": {
+    "train": 359,
+    "validation": 120,
+    "test": 120
+  },
+  "segment_counts": {
+    "normal": 599,
+    "anomaly": 21
+  },
+  "dedup": {
+    "normal_removed": 1,
+    "anomaly_removed": 0
+  },
+  "time_reversals": 0,
+  "interval_breaks_after_dedup": 618,
+  "rolling_group_sizes": [
+    120,
+    120,
+    120,
+    120,
+    119
+  ],
+  "oof_blocks": [
+    90,
+    90,
+    90,
+    89
+  ],
+  "split_name_mapping": {
+    "EX01_evaluation": "v2 test; assignment unchanged"
+  },
+  "notes": [
+    "No windows/features/models/scores created in K01.",
+    "PASS is KAMP-only; EX01 global HOLD and Paderborn HOLD remain unchanged.",
+    "Anomaly labels were used only for audit and fixed test split verification."
+  ]
+}

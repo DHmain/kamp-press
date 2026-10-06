@@ -1,0 +1,18 @@
+[
+  {
+    "path": "RULE.md",
+    "sha256": "fbe7c8e1ffcba1bc52b6756c5a4ce4d0730b625ad93639f5973e9a7ee4f6090d"
+  },
+  {
+    "path": "reports/external_residual_model_validation_design.md",
+    "sha256": "4847dd4a5097634a93d68144376edb0c8a0ca58887ac4a5172878c6ca71623b3"
+  },
+  {
+    "path": "requirements-external.lock.txt",
+    "sha256": "3aa3729ed792376f8c415560693150058f857cad306a349bab41338db8865b3b"
+  },
+  {
+    "path": "scripts/external_prepare.py",
+    "sha256": "77d3026495c7fecc8b28f3ee85d04f075a1f3da99c979330171be2d537beae18"
+  }
+]

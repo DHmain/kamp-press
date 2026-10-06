@@ -1,0 +1,22 @@
+{
+  "phase": "EX00",
+  "status": "PASS",
+  "parent_receipt_sha256": null,
+  "created_utc": "2026-10-06T07:07:39.218274+00:00",
+  "run_id": "extres-prep-20261006-ex00",
+  "command": " .venv-external/Scripts/python.exe scripts/external_prepare.py --run-id extres-prep-20261006-ex00",
+  "outputs": {
+    "archive_inventory.csv": "90bfaa3c89f48da6c85037ae78513bdc0f1b842ea7a8e9f5967def1cd93fd616",
+    "candidate_registry.csv": "c5bcd96c526ddc024dfb5196827533b3071a2e49d1fa1898ec77edefcd187005",
+    "environment.json": "45227bcd3e739823ade2c9d072087c52c7f17c7c220fad48c2c2ff18d47e5750",
+    "normal_mat_smoke.json": "7d72a9d8dc65c8b9c26aa1adc066f35ded28cb5be66fb3493999b3762dce2b63",
+    "protocol.json": "0dd90a15856acd752fe7dbdee1863e76d7a64b8bae6187ab28c9662df4ed5e3c",
+    "rubric_evidence_plan.csv": "146f5b264088d5a81c7f40c1d1075b185978c23d17e45ba5cdaab5507505cad9",
+    "source_manifest.json": "0adb3a03e68154faf6979debb1bc5658abdbe961b42c0440dd1f7bb6c590d719"
+  },
+  "seed": 2026,
+  "model_training_executed": false,
+  "failures": [],
+  "next": "EX01 eligible; missing inventory reconciliation remains EX01 gate",
+  "full_pipeline_ready": false
+}

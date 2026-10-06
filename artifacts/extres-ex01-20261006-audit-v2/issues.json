@@ -1,0 +1,8 @@
+[
+  {
+    "dataset": "Paderborn",
+    "record": "KA08/N15_M01_F10_KA08_2.mat",
+    "reason": "MAT_parse:TypeError:Expecting matrix here",
+    "severity": "HOLD"
+  }
+]

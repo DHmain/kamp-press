@@ -1,0 +1,325 @@
+[
+  {
+    "dataset": "KAMP",
+    "path": "data/raw/press_data_normal.csv",
+    "sha256": "f2d61cb3b3108f49a3305d2966b3a31f26942ac8af8ffc9eb531b432b945b0a7",
+    "bytes": 1211960,
+    "role": "raw",
+    "row_count": 20000,
+    "label_distribution": {
+      "0": 20000
+    }
+  },
+  {
+    "dataset": "KAMP",
+    "path": "data/raw/outlier_data.csv",
+    "sha256": "9fad8c238e63dba3257d8be32a32362548955c772171a95c0d2af61b0435ed2e",
+    "bytes": 38823,
+    "role": "raw",
+    "row_count": 600,
+    "label_distribution": {
+      "1": 600
+    }
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/K001.rar",
+    "sha256": "0f119ebdb28fb2f4d9fac1beb1319429f63f7ae1256c23c872f280f3560918e5",
+    "bytes": 173881721,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/K002.rar",
+    "sha256": "1040da8b74d169c4e8c8545afa335d7a3a320bcaf36a471250c3e434bc4caffd",
+    "bytes": 161981588,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/K003.rar",
+    "sha256": "d7d1edf6047fac088efe118198abd0856c5280dd8653496fbac9a5d877180f1e",
+    "bytes": 173194389,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/K004.rar",
+    "sha256": "97242542046cf3ce286c13e12d8df11f618a53365efe592750e2047256345333",
+    "bytes": 163337851,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/K005.rar",
+    "sha256": "2faf0ee4ee66055bcc066e5b6d9ed9fc44638b2c1ea397a279261103aa83caaa",
+    "bytes": 167366765,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/K006.rar",
+    "sha256": "250b8e0ef18082163ae4003cd7f50e6daa3061b3a095e226378910da55b78b94",
+    "bytes": 175997605,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA01.rar",
+    "sha256": "6a6be1e11132730cc6f560d51eacedcbfd5fd74b829e9d8d3728c6c8a7cd4c0e",
+    "bytes": 166571438,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA03.rar",
+    "sha256": "21f188899e46183a29752e5dbc830e3132e0fee4d7eb5507450d1730a5b264b5",
+    "bytes": 176196084,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA04.rar",
+    "sha256": "6fc317157e2cd4cb55bc54d6fac1b1753f8ab31abcccd1ac68cbfb78e5e8299d",
+    "bytes": 180920703,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA05.rar",
+    "sha256": "880ad18fae8f1deef2c99643cb74e2dbd284cdf1fe490caff9418717729c4dd1",
+    "bytes": 163644977,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA06.rar",
+    "sha256": "a0f3e8b167b1a1cee63f904566dff6ee8b0d905ffb67796809dbfc7f279c5f60",
+    "bytes": 164139086,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA07.rar",
+    "sha256": "0c081e1fe273d17cf26f052bd99c742fc9a1fcbbc76667b4c0c394f3a8aaf95b",
+    "bytes": 160346192,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA08.rar",
+    "sha256": "aa5c16a379859f67018e23818d671bd12a5c820eb75d02d3a037a16b8a06fd7f",
+    "bytes": 169188540,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA09.rar",
+    "sha256": "6a4fb9b05c95324d9f4ee38d3855106dba21052309f25c30c866dbae9305ce9b",
+    "bytes": 171467156,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA15.rar",
+    "sha256": "2914d003a7a7a23425a825f03f09b2dede8e0f53c266e0b3ad90aa6b98958b7b",
+    "bytes": 164268273,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA16.rar",
+    "sha256": "3e300d2e3402b47a18ce9c75694d3146f6e4b5f86bcd1d159f4938221fb261b6",
+    "bytes": 167165704,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA22.rar",
+    "sha256": "95790035ebe5a69bb298f93a7f4fc64769f0baeffd04a2cbb3ff5b4af8608642",
+    "bytes": 159054470,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KA30.rar",
+    "sha256": "cbe1810281a7cbd28d5ad0372cc392c910744709d46d4db501a45eeea18dd518",
+    "bytes": 163625195,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KB23.rar",
+    "sha256": "a07e976b285438c33492650c4f5b28250a49e7855990191b30b6bcb541831c6c",
+    "bytes": 170933916,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KB24.rar",
+    "sha256": "ae5928ee2ed02773e3787aeceaae73074b15ff3ae158cd932c7a6865fbc9c1ff",
+    "bytes": 186677308,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KB27.rar",
+    "sha256": "738b9c332b31038ab051f60a7e1ceec5612f28449254cccda6154ae14655e4aa",
+    "bytes": 162452979,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI01.rar",
+    "sha256": "b1dd6d99bb64d556f889fefaedb7e6e672900f5f015125615feaae776f055348",
+    "bytes": 175265779,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI03.rar",
+    "sha256": "725010ee4158256eef9ef7f58da835fc2150579d6e97b5d48bcd2ee70795d77e",
+    "bytes": 159217524,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI04.rar",
+    "sha256": "8fde861a9ceac4b41fe8a030b4c5bbb4b9b9af0590d9338a8de0150b4661be77",
+    "bytes": 172644279,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI05.rar",
+    "sha256": "5a936f170f4188e38c537b05a260a3cf60cc3b671f90502a008636aac6c66bf4",
+    "bytes": 160359281,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI07.rar",
+    "sha256": "5f3089d19db77ae071a6731198ef116c800e03d3628316086f4672d029d5a2ed",
+    "bytes": 160646876,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI08.rar",
+    "sha256": "f00d6dca7360ed6ec30b78c0e186161913852db4c209551975c5a0998447d514",
+    "bytes": 163760131,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI14.rar",
+    "sha256": "16911b5f8c723b568b6aa69397b00796fea41e43bf627a1a0158a7294f2b7a60",
+    "bytes": 163581312,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI16.rar",
+    "sha256": "f7f4ce4feffc3ae799f92289cdea7708d2cf6e154ad5382f9f4c2c8bed890c44",
+    "bytes": 166348305,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI17.rar",
+    "sha256": "d80dbdb612cfaeb7ba1ffe6387c52c4d938084b2466e55d96a5528aff4d8b084",
+    "bytes": 167363476,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI18.rar",
+    "sha256": "37b9b17c392d033f0b14c35bf0fd19ea878909299cdc8c517e2226f794048615",
+    "bytes": 161226797,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "Paderborn",
+    "path": "data/external/Paderborn Bearing Dataset/KI21.rar",
+    "sha256": "1e3c563fa1d1564e3586736189b2e0807688389b549944af4a06908485c1d5bf",
+    "bytes": 164882839,
+    "role": "raw_archive"
+  },
+  {
+    "dataset": "ZeMA",
+    "path": "data/external/condition-monitoring-of-hydraulic-systems/profile.txt",
+    "sha256": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a",
+    "bytes": 31196,
+    "role": "audit_label"
+  },
+  {
+    "dataset": "ZeMA",
+    "path": "data/external/condition-monitoring-of-hydraulic-systems/EPS1.txt",
+    "sha256": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+    "bytes": 87411594,
+    "role": "selected_raw_sensor"
+  },
+  {
+    "dataset": "ZeMA",
+    "path": "data/external/condition-monitoring-of-hydraulic-systems/VS1.txt",
+    "sha256": "a6227d9bcb807ee9835c32e73834d3eb9262f0f5cad1b176ca10c473ced25e99",
+    "bytes": 778499,
+    "role": "selected_raw_sensor"
+  },
+  {
+    "dataset": "ZeMA",
+    "path": "data/external/condition-monitoring-of-hydraulic-systems/description.txt",
+    "sha256": "4fef5898364bc12d8e7ab43192c60197ebc501c953557de110ee993b7e0d37d9",
+    "bytes": 4575,
+    "role": "metadata"
+  },
+  {
+    "dataset": "ZeMA",
+    "path": "data/external/condition-monitoring-of-hydraulic-systems/documentation.txt",
+    "sha256": "9fe5ce23d5b850df9bf38335588aa98601475b42b7551d10e84b1d075f7b62b4",
+    "bytes": 4719,
+    "role": "metadata"
+  },
+  {
+    "dataset": "FineBlanking",
+    "path": "data/external/dataverse_files/E1_punch_force.json",
+    "sha256": "b566eb25004cabae471bc30f96240e4ba2b6eaa6434f07208c08d973dddc9c21",
+    "bytes": 419730516,
+    "role": "disabled_track_raw_or_metadata"
+  },
+  {
+    "dataset": "FineBlanking",
+    "path": "data/external/dataverse_files/E2_punch_force.json",
+    "sha256": "d9dee9409e28eba1dbcf1ef5b8f35fd14e65e58fcf9f1c91582c5cc17000b54b",
+    "bytes": 405595928,
+    "role": "disabled_track_raw_or_metadata"
+  },
+  {
+    "dataset": "FineBlanking",
+    "path": "data/external/dataverse_files/E3_punch_force.json",
+    "sha256": "afdd48565e326fabf8a66d881504e8668ee624b620e8dc9eda7ee01f284646b6",
+    "bytes": 251972651,
+    "role": "disabled_track_raw_or_metadata"
+  },
+  {
+    "dataset": "FineBlanking",
+    "path": "data/external/dataverse_files/E4_punch_force.json",
+    "sha256": "b889813dc485f42b7eb1b3de651c8dd364a52538b79f6fffde3da1780b71c503",
+    "bytes": 422230249,
+    "role": "disabled_track_raw_or_metadata"
+  },
+  {
+    "dataset": "FineBlanking",
+    "path": "data/external/dataverse_files/E_Wear_AVG.json",
+    "sha256": "27acb58f194dc37cb7c85110c25223eeb2851b30aa4d6b5bead73485f96802f1",
+    "bytes": 496,
+    "role": "disabled_track_raw_or_metadata"
+  },
+  {
+    "dataset": "FineBlanking",
+    "path": "data/external/dataverse_files/metadata.json",
+    "sha256": "b1dbd9e005db42302843f05b820452ec19d4f7d47c0b7f9df11e894b1bdb3314",
+    "bytes": 13048,
+    "role": "disabled_track_raw_or_metadata"
+  }
+]

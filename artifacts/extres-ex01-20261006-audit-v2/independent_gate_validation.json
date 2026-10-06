@@ -1,0 +1,18 @@
+{
+  "EX01": "HOLD",
+  "EX02_start": "HOLD",
+  "checks": [
+    "receipt_chain",
+    "output_hashes",
+    "executed_code_hash",
+    "KAMP_segment_split_counts",
+    "2560_records_32_bearings",
+    "group_disjointness",
+    "normal_only_fit_splits",
+    "P3_condition_exclusion",
+    "ZeMA_32_8_8"
+  ],
+  "raw_identity": "before_after hashes checked by audit execution",
+  "model_training_executed": false,
+  "receipt_sha256": "fe2e377d744b7666493d10b7aab73e42d3a9ff19479978edb3dbd0fe4b33f780"
+}

@@ -1,0 +1,53 @@
+{
+  "run_id": "p01-20260930T024625643Z",
+  "files": [
+    {
+      "file": "data/raw/press_data_normal.csv",
+      "kind": "normal",
+      "rows": 20000,
+      "duplicate_rows": 1,
+      "time_reversals": 0,
+      "interval_breaks_after_dedup": 598,
+      "segments": 599,
+      "error_counts": {},
+      "decimal_places": {
+        "AI0_Vibration": {
+          "min": 2,
+          "max": 16
+        },
+        "AI1_Vibration": {
+          "min": 1,
+          "max": 16
+        },
+        "AI2_Current": {
+          "min": 1,
+          "max": 14
+        }
+      }
+    },
+    {
+      "file": "data/raw/outlier_data.csv",
+      "kind": "outlier",
+      "rows": 600,
+      "duplicate_rows": 0,
+      "time_reversals": 0,
+      "interval_breaks_after_dedup": 20,
+      "segments": 21,
+      "error_counts": {},
+      "decimal_places": {
+        "AI0_Vibration": {
+          "min": 5,
+          "max": 11
+        },
+        "AI1_Vibration": {
+          "min": 6,
+          "max": 11
+        },
+        "AI2_Current": {
+          "min": 1,
+          "max": 16
+        }
+      }
+    }
+  ]
+}

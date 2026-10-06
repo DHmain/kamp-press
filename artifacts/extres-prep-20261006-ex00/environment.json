@@ -1,0 +1,16 @@
+{
+  "python": "3.12.10",
+  "executable": "C:\\Users\\SSAFY\\Desktop\\kamp-press\\.venv-external\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "tar": "C:\\Windows\\System32\\tar.exe",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "rarfile": "4.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "cloudpickle": "3.1.2"
+  },
+  "sandbox_note": "host Python requires approved execution outside restricted sandbox"
+}

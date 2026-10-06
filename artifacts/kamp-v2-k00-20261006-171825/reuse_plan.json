@@ -1,0 +1,53 @@
+﻿{
+    "protocol_id":  "kamp-residual-v2",
+    "run_id":  "kamp-v2-k00-20261006-171825",
+    "created_at":  "2026-10-06T17:18:25.9446138+09:00",
+    "reuse":  [
+                  {
+                      "source":  "artifacts/extres-ex01-20261006-audit-v2",
+                      "phase":  "EX01",
+                      "overall_status":  "HOLD",
+                      "track":  "KAMP",
+                      "track_status":  "PASS",
+                      "scope":  "input audit, deduplicated rows, segment and split references after K01 hash and lineage verification",
+                      "copy_as_new_PASS":  false
+                  },
+                  {
+                      "source":  "artifacts/p01-20260930T024625643Z",
+                      "phase":  "P01",
+                      "status":  "historical PASS",
+                      "scope":  "cross-check only; not sole v2 lineage proof",
+                      "copy_as_new_PASS":  false
+                  },
+                  {
+                      "source":  "artifacts/p02-20260930T024739036Z",
+                      "phase":  "P02",
+                      "status":  "historical PASS",
+                      "scope":  "E00/PSD and expected counts as diagnostic references",
+                      "copy_as_new_PASS":  false
+                  },
+                  {
+                      "source":  "artifacts/p03-20260930T030258325Z",
+                      "phase":  "P03",
+                      "status":  "historical result",
+                      "scope":  "baseline formula and previously accessed results",
+                      "copy_as_new_PASS":  false
+                  },
+                  {
+                      "source":  "artifacts/extres-prep-20261006-ex00",
+                      "phase":  "EX00",
+                      "status":  "PASS",
+                      "scope":  "environment/source provenance only",
+                      "copy_as_new_PASS":  false
+                  }
+              ],
+    "verification_required_K01":  [
+                                      "hash current raw normal/anomaly CSV and compare EX01 manifest",
+                                      "verify deduplicated row lineage and segment counts",
+                                      "verify normal 359/120/120, anomaly test-only, zero overlap",
+                                      "materialize rolling G1-G5 and T1-T4 manifests without changing base split"
+                                  ],
+    "historical_results_prior_access":  true,
+    "post_hoc":  true,
+    "independent_test_claim":  false
+}

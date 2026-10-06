@@ -1,0 +1,6 @@
+run_id,experiment,setting,train_transform,validation_transform,fit_split,threshold_split,threshold,validation_fpr,normal_evaluation_fpr,outlier_window_alert_rate,eligible_outlier_segments,outlier_segments_caught,post_hoc
+"p05-20260930T031155075Z","E08","primary_6dp","primary_6dp","primary_6dp","normal_train","normal_validation","1.472643358169949","0.04838709677419355","0.0076045627376425855","0.8611111111111112","13","13","false"
+"p05-20260930T031155075Z","E08","raw_precision","primary_6dp","raw_precision","normal_train","normal_validation","1.472643358169949","0.04838709677419355","0.0076045627376425855","0.8611111111111112","13","13","false"
+"p05-20260930T031155075Z","E08","scale_plus_5pct","primary_6dp","scale_plus_5pct","normal_train","normal_validation","1.6585278515153712","0.04838709677419355","0.0076045627376425855","0.8055555555555556","13","12","false"
+"p05-20260930T031155075Z","E08","offset_fixed","primary_6dp","offset_fixed","normal_train","normal_validation","4.7969987740461475","0.04838709677419355","0.015209125475285171","0.7222222222222222","13","12","false"
+"p05-20260930T031155075Z","E08","vibration_polarity","primary_6dp","vibration_polarity","normal_train","normal_validation","1.3872957826646217","0.04838709677419355","0.0038022813688212928","0.7777777777777778","13","12","false"

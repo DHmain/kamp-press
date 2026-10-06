@@ -1,0 +1,10 @@
+dataset,sensor,quantity,unit,sample_rate,boundary,status,restriction
+KAMP,AI0_Vibration,vibration,not_confirmed_in_CSV,10,0.1s interval departure,EMPIRICAL_ONLY,no physical unit conversion
+KAMP,AI1_Vibration,vibration,not_confirmed_in_CSV,10,0.1s interval departure,EMPIRICAL_ONLY,no physical unit conversion
+KAMP,AI2_Current,current,not_confirmed_in_CSV,10,0.1s interval departure,EMPIRICAL_ONLY,no physical unit conversion
+Paderborn,phase_current_1,phase_current,unspecified_in_MAT,per_record_XIndex_axis,independent_MAT,EMPIRICAL_ONLY,use measured time axis; no fixed 6400-point bins or physical conversion
+Paderborn,phase_current_2,phase_current,unspecified_in_MAT,per_record_XIndex_axis,independent_MAT,EMPIRICAL_ONLY,use measured time axis; no fixed 6400-point bins or physical conversion
+Paderborn,vibration_1,vibration,unspecified_in_MAT,per_record_XIndex_axis,independent_MAT,EMPIRICAL_ONLY,use measured time axis; no fixed 6400-point bins or physical conversion
+ZeMA,EPS1,motor_power,W,100,60s cycle file row,PASS,synchronous source cycle; unknown absolute start/session; no SI motor-current interpretation
+ZeMA,VS1,vibration_velocity,mm/s,1,60s cycle file row,PASS,synchronous source cycle; unknown absolute start/session; no SI motor-current interpretation
+FineBlanking,punch_force,force_waveform,unconfirmed,unconfirmed,stroke,SKIP,F/F-P disabled in EX00; no interpolation; stage/stroke mapping unverified

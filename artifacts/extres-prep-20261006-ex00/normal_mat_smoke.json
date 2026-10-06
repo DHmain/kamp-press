@@ -1,0 +1,46 @@
+{
+  "archive": "data/external/Paderborn Bearing Dataset/K001.rar",
+  "member": "K001/N15_M07_F04_K001_1.mat",
+  "archive_member_count": 83,
+  "mat_sha256": "4790406e566cd6ed93241bc0a1e51ea7b9603c38a712a93d2946140dfa581458",
+  "channels": [
+    {
+      "name": "phase_current_1",
+      "samples": 258669
+    },
+    {
+      "name": "phase_current_2",
+      "samples": 258669
+    },
+    {
+      "name": "vibration_1",
+      "samples": 258669
+    }
+  ],
+  "axes": [
+    {
+      "raster": "Mech_4kHz",
+      "samples": 16001,
+      "start": -9.367148597194674e-05,
+      "end": 3.9999059007903477,
+      "median_dt": 0.0002497906292586727
+    },
+    {
+      "raster": "HostService",
+      "samples": 258669,
+      "start": 0.0,
+      "end": 3.999992300973756,
+      "median_dt": 1.5825776168654215e-05
+    },
+    {
+      "raster": "Temp_1Hz",
+      "samples": 5,
+      "start": -0.0028127109212398175,
+      "end": 3.99718686135508,
+      "median_dt": 1.0
+    }
+  ],
+  "units": "empty_in_sample; do_not_infer_SI_units",
+  "scope": "one_normal_record_only_not_full_audit",
+  "status": "PASS"
+}
